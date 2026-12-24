@@ -1,0 +1,3 @@
+Chromium: PASS JavaScript startup, image, mobile navigation, send simulated response, create/rename/switch/delete room (with confirmation), restore from mock localStorage, AI toggles, portrait collapse, widths 360/393/768/1366, old storage key. No page errors in harness.
+Network navigation blocked in test environment: used set_content with simulated localStorage; actual HTTPS/real persistence not tested.
+Android Gradle project source prepared; APK NOT built (no Android SDK/Gradle). Device not tested. No live AI.

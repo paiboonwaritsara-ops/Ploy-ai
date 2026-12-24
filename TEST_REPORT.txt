@@ -1,14 +1,18 @@
-PLOY AI v0.0.3e — PLY-03E Face Call UI
-Base: v0.0.3d PC Full PATCH. Worker/config/Android permissions unchanged.
-Chromium: local HTTP navigation blocked ERR_BLOCKED_BY_ADMINISTRATOR. Tested actual embedded UI JavaScript via page.set_content at 393x873 CSS px, not a deployed site.
-PASS face opens, image loads, full-body hidden
-PASS face message and simulated reply caption
-PASS same room/history when switching to chat
-PASS return to full-body
-PASS mic/audio/camera disabled
-PASS mobile no horizontal overflow
-PASS no JavaScript page errors
-Not tested: persistent storage after reload (origin not available), actual Android WebView, deployment, live AI, APK build. No real AI calls.
+PLOY AI v0.0.3f — PLY-03F VTuber Preview
+Base v0.0.3e PC Full. Worker/config unchanged; Android versionCode 8.
+Chromium actual HTML set_content, 393x873 viewport; URL navigation blocked by administrator, localStorage mocked.
+PASS JS initialization
+PASS Face navigation and original portrait
+PASS Idle animation transform changes
+PASS Motion toggle off
+PASS Motion preference written to mocked storage
+PASS Bedtime greeting labeled scripted
+PASS Existing demo chat send
+PASS Shared history across face/chat
+PASS Reduced motion respected
+PASS No JS errors
+Speech API mock: PASS rejects non-local voice; PASS local mock starts/stops on navigation.
+Not tested: actual Thai speech audio, storage reload, real HTTPS deployment, Android WebView/APK, live AI. No AI API calls.
 
 PASS Node >= 20
 PASS Required paths
@@ -20,17 +24,18 @@ PASS No bundled local secret files
 PASS Embedded JS syntax
 PASS Android API allowlist and INTERNET permission
 PASS Face Call UI present
+PASS VTuber local motion and speech guard
 TAP version 13
 # Subtest: guard, auth, origin, unlock, validation, model and quota
 ok 1 - guard, auth, origin, unlock, validation, model and quota
   ---
-  duration_ms: 63.942873
+  duration_ms: 93.882759
   type: 'test'
   ...
 # Subtest: Android CORS narrow allowlist; auth remains required; preflight uses no AI
 ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no AI
   ---
-  duration_ms: 3.863325
+  duration_ms: 4.225418
   type: 'test'
   ...
 1..2
@@ -41,6 +46,6 @@ ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no A
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 139.615703
+# duration_ms 165.065331
 PASS Worker mock test
 Preflight PASS (local only; no deploy or real AI).

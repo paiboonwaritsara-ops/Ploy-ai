@@ -34,3 +34,9 @@
 - Worker, token, quota, storage key และ API permissions ไม่เปลี่ยน; ไม่มีการเปิด AI หรือ deploy. APK ยังไม่ build. PLY-02/03 ยังรอตรวจรับจริง; PLY-04 ยังไม่เริ่ม.
 - GitHub https://github.com/paiboonwaritsara-ops/Ploy-ai (Public ตามภาพ); Worker https://ploy-ai.paiboonwaritsara.workers.dev/ (v0.0.2a ล่าสุดที่ยืนยัน). ห้ามเก็บรหัสหรือประวัติใน GitHub.
 - ตรวจ Node preflight 11/11, Worker mock 2/2, Chromium set_content 7/7 (393x873); HTTP navigation blocked; ไม่ได้ตรวจการบันทึกหลัง reload.
+
+## v0.0.3f — PLY-03F VTuber Preview
+- ฐาน v0.0.3e PC Full; ผู้ใช้ยืนยันหน้า GitHub Pages แสดง v0.0.3e แล้ว https://paiboonwaritsara-ops.github.io/Ploy-ai/ ใช้เป็นเว็บทดสอบ UI หลัก; Cloudflare ยัง v0.0.2a ล่าสุดที่ยืนยัน.
+- เพิ่ม CSS idle motion ภาพเดิม, สวิตช์หยุดภาพ, reduced motion, ปุ่มคำทักทายก่อนนอนที่เตรียมไว้ (ไม่ใช่ AI ไม่บันทึกแชท), อ่านข้อความด้วยเสียงไทยในเครื่องเมื่อ browser รายงาน localService=true เท่านั้น. ยังไม่ใช่ rig/Live2D/กะพริบตา/lip sync; ไมค์และกล้องปิด.
+- ตรวจ preflight 12/12, Worker mock 2/2, Chromium set_content 10/10 พร้อม storage จำลอง, voice mock 2/2. ยังไม่ทดสอบเสียงจริง, HTTPS รุ่นใหม่, reload จริง หรือ APK. ไม่ deploy ไม่เรียกโมเดล. PLY-03 และ PLY-02 ส่วนเหลือยังไม่ผ่าน; PLY-04 ยังไม่เริ่ม.
+- iPad Ready 4 ไฟล์ root, PC Full รุ่น 0.0.3f เป็นฐานล่าสุด. Android-first.

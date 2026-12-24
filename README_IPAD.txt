@@ -1,6 +1,8 @@
-PLOY AI v0.0.3e | PLY-03E Face Call UI
-แตก ZIP แล้วอัปโหลดทั้ง 4 ไฟล์เข้า root GitHub Ploy-ai เดิม ไม่ deploy Cloudflare จากชุดนี้
-Commit: feat(ploy): add static face call mode (PLY-03E)
-เก็บ PC Full PATCH สำหรับ PC; มี Worker และ Android build ครบ
-Face Call เป็นภาพนิ่ง ใช้ห้องแชทเดิม ไมค์ กล้อง เสียง ยังปิด
-เว็บไซต์ Worker ล่าสุดที่ยืนยัน v0.0.2a; ยังไม่ deploy รุ่นนี้
+PLOY AI v0.0.3f | PLY-03F VTuber Preview
+แตก ZIP และอัปโหลด 4 ไฟล์ที่ root GitHub Ploy-ai เดิม
+Commit: feat(ploy): add animated face call and local Thai voice preview (PLY-03F)
+ทดสอบหลัง GitHub Pages build ผ่าน: https://paiboonwaritsara-ops.github.io/Ploy-ai/
+ตรวจ v0.0.3f > สนทนาแบบเห็นหน้า > ภาพเคลื่อนไหว > ทักทายก่อนนอน
+เสียงทดลองใช้เฉพาะเสียงไทย localService ที่เบราว์เซอร์รายงานว่ามี หากไม่มีอ่านข้อความได้ ไม่ใช้เสียงออนไลน์แทน
+ภาพขยับทั้งภาพด้วย CSS ไม่ใช่ Live2D, ไม่มี blink/lip sync, ไมค์/กล้องยังปิด
+Cloudflare ไม่ต้องอัปเดต (ยัง v0.0.2a ล่าสุดที่ยืนยัน) ใช้ PC Full PATCH เมื่อติดตั้งสมองและ APK

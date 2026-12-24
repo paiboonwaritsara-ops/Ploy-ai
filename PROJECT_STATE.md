@@ -28,3 +28,9 @@
 - เพิ่ม INTERNET ให้ APK พร้อม allowlist เฉพาะ Worker /api/unlock และ /api/chat; UI ในเครื่องเดิม; CORS จำกัด appassets origin และคง token/20 requests/day/free-plan gate. ไม่มี auto enable, token ไม่เก็บในประวัติ. เพิ่มคำเตือนข้อมูลส่ง Cloudflare.
 - Node preflight 10/10, Worker mock tests 2/2; Chromium URL ถูกบล็อก จึงยังไม่มีผล browser integration รอบนี้. ไม่ build APK ไม่ deploy ไม่เรียกโมเดลจริง. PLY-02/03 ยังไม่ผ่านครบ. v0.0.3c เป็นฐานซอร์ส.
 - iPad Ready 4 ไฟล์ root; PC Full รุ่น 0.0.3d สำหรับ build/deploy. เว็บไซต์ล่าสุดที่ยืนยัน v0.0.2a. PLY-04 ยังไม่เริ่ม.
+
+## v0.0.3e — PLY-03E Face Call UI
+- ผู้ใช้อนุมัติโหมดใบหน้าแบบวิดีโอคอลระดับภาพนิ่ง; Android-first. เพิ่มหน้า Face Call พร้อมภาพระยะใกล้จากตัวละครชุดเดิม สลับเต็มตัว/ใบหน้า/แชท ใช้ห้องและประวัติเดิม แสดงคำตอบจริงหรือจำลองตามสถานะเดิม. ไมค์ กล้อง เสียง และอนิเมชันยังไม่เปิด.
+- Worker, token, quota, storage key และ API permissions ไม่เปลี่ยน; ไม่มีการเปิด AI หรือ deploy. APK ยังไม่ build. PLY-02/03 ยังรอตรวจรับจริง; PLY-04 ยังไม่เริ่ม.
+- GitHub https://github.com/paiboonwaritsara-ops/Ploy-ai (Public ตามภาพ); Worker https://ploy-ai.paiboonwaritsara.workers.dev/ (v0.0.2a ล่าสุดที่ยืนยัน). ห้ามเก็บรหัสหรือประวัติใน GitHub.
+- ตรวจ Node preflight 11/11, Worker mock 2/2, Chromium set_content 7/7 (393x873); HTTP navigation blocked; ไม่ได้ตรวจการบันทึกหลัง reload.

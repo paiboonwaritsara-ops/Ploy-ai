@@ -1,6 +1,15 @@
-PLOY AI v0.0.3d — local source checks only
-Chromium navigation blocked ERR_BLOCKED_BY_ADMINISTRATOR; no live browser/WebView verification.
-No Android SDK build, no deployment, no actual AI requests.
+PLOY AI v0.0.3e — PLY-03E Face Call UI
+Base: v0.0.3d PC Full PATCH. Worker/config/Android permissions unchanged.
+Chromium: local HTTP navigation blocked ERR_BLOCKED_BY_ADMINISTRATOR. Tested actual embedded UI JavaScript via page.set_content at 393x873 CSS px, not a deployed site.
+PASS face opens, image loads, full-body hidden
+PASS face message and simulated reply caption
+PASS same room/history when switching to chat
+PASS return to full-body
+PASS mic/audio/camera disabled
+PASS mobile no horizontal overflow
+PASS no JavaScript page errors
+Not tested: persistent storage after reload (origin not available), actual Android WebView, deployment, live AI, APK build. No real AI calls.
+
 PASS Node >= 20
 PASS Required paths
 PASS Root and web UI identical
@@ -10,17 +19,18 @@ PASS Worker remains disabled by default
 PASS No bundled local secret files
 PASS Embedded JS syntax
 PASS Android API allowlist and INTERNET permission
+PASS Face Call UI present
 TAP version 13
 # Subtest: guard, auth, origin, unlock, validation, model and quota
 ok 1 - guard, auth, origin, unlock, validation, model and quota
   ---
-  duration_ms: 59.949452
+  duration_ms: 63.942873
   type: 'test'
   ...
 # Subtest: Android CORS narrow allowlist; auth remains required; preflight uses no AI
 ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no AI
   ---
-  duration_ms: 5.021466
+  duration_ms: 3.863325
   type: 'test'
   ...
 1..2
@@ -31,6 +41,6 @@ ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no A
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 152.458696
+# duration_ms 139.615703
 PASS Worker mock test
 Preflight PASS (local only; no deploy or real AI).

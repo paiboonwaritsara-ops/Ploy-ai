@@ -1,128 +1,15 @@
-PLOY AI v0.0.3n1 | RIG-05A
-Base v0.0.3n PC Full. Android versionCode 18.
-PASS Node >= 20
-PASS Required paths
-PASS Root and web UI identical
-PASS UI version and backup preserved
-PASS Android version and asset sync
-PASS Worker remains disabled by default
-PASS No bundled local secret files
-PASS Embedded JS syntax
-PASS Android API allowlist and INTERNET permission
-PASS Face Call UI present
-PASS VTuber local motion and speech guard
-PASS Local call lifecycle present
-PASS Fullscreen call dialog present
-PASS Clean call controls
-PASS Render Core local rig
-PASS RIG-02 independent raster layers and lab
-PASS RIG-03 mouth presets and local sequence
-PASS RIG-03A single mouth patch and comparison
-PASS RIG-04 expression presets and single mouth compositor
-PASS RIG-05 bounded head warp and local nod lifecycle
-PASS RIG-05A rigid facial core
-TAP version 13
-# Subtest: guard, auth, origin, unlock, validation, model and quota
-ok 1 - guard, auth, origin, unlock, validation, model and quota
-  ---
-  duration_ms: 53.577992
-  type: 'test'
-  ...
-# Subtest: Android CORS narrow allowlist; auth remains required; preflight uses no AI
-ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no AI
-  ---
-  duration_ms: 4.372912
-  type: 'test'
-  ...
-1..2
-# tests 2
-# suites 0
-# pass 2
-# fail 0
-# cancelled 0
-# skipped 0
-# todo 0
-# duration_ms 131.269785
-PASS Worker mock test
-Preflight PASS (local only; no deploy or real AI).
-
-Head Chromium tests:
-PASS rigid face core and pair distances
-PASS bounded #headRoll -100
-PASS bounded #headRoll 100
-PASS bounded #headYaw -100
-PASS bounded #headYaw 100
-PASS bounded #headPitch -100
-PASS bounded #headPitch 100
-PASS six distinct poses
-PASS reset
-PASS combined head mouth expression
-PASS full reset
-PASS lab nod moves
-PASS lab nod ends
-PASS leave stops lab
-PASS call nod moves
-PASS call nod ends
-PASS motion off resets
-PASS hangup stops
-PASS reduced lab
-PASS reduced call
-PASS no page errors
-PASS no network
-TOTAL 22
-
-Regression Chromium tests:
-MODE set_content + localStorage mock
-PASS version
-PASS three raster layers
-PASS independent #rigLeft
-PASS reset #rigLeft
-PASS independent #rigRight
-PASS reset #rigRight
-PASS independent #rigMouthInput
-PASS reset #rigMouthInput
-PASS shape neutral
-PASS shape closed
-PASS shape aa
-PASS shape ii
-PASS shape uu
-PASS shape ee
-PASS shape oo
-PASS distinct shapes
-PASS expression neutral
-PASS expression smile
-PASS expression laugh
-PASS expression think
-PASS expression surprise
-PASS expression relax
-PASS six distinct expressions
-PASS mouth and expression combine
-PASS strength zero
-PASS expression reset
-PASS sequence changes shapes
-PASS stop neutral
-PASS sequence completes
-PASS leave stops sequence
-PASS ring
-PASS canvas active
-PASS mic camera remain disabled
-PASS call expression smile
-PASS call expression laugh
-PASS mouth demo
-PASS eye demo
-PASS demo ends
-PASS motion off neutral
-PASS loop stopped
-PASS call expression reset on motion off
-PASS motion on
-PASS chat panel opens
-PASS chat reply
-PASS hangup
-PASS cancel ringing
-PASS no page errors
-PASS no external requests
-PASS lab reduced motion
-PASS reduced motion
-TOTAL 50
-
-No deployment, physical device, APK build, live AI, actual voice, FPS, camera, or real persistence verification.
+v0.0.3o VIS-01 | local validation
+Base: v0.0.3n1 PC Full; root/web identical. Worker unchanged. Android CAMERA manifest and restricted video-only WebChromeClient runtime permission added; native build and permissions not tested.
+Preflight: 23/23 (including Worker mock 2/2). Chromium: 12/12 camera lifecycle checks, set_content, mocked secure context and localStorage; mocked getUserMedia returns real canvas captureStream track with synthetic frames; no physical camera. Direct HTTPS navigation was blocked (ERR_BLOCKED_BY_ADMINISTRATOR). No new outgoing requests or JS errors during test. Full rig regression suite not rerun. API calls 0. No deployment, APK build, actual camera or FPS test. Screenshot uses synthetic camera image.
+PASS secure-context mock
+PASS no camera at launch
+PASS no automatic camera on call
+PASS rear requested, no audio
+PASS live local fake stream
+PASS preview and avatar visible
+PASS close stops tracks and clears video
+PASS hangup stops tracks
+PASS permission refusal handled
+PASS late stream after hangup stopped
+PASS no outgoing network beyond page
+PASS no JS errors

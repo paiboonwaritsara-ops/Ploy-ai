@@ -106,3 +106,29 @@ PASS permission refusal handled
 PASS late stream after hangup stopped
 PASS no outgoing network beyond page
 PASS no JS errors
+
+
+## v0.0.3t — RIG-L07 VTuber Call Integration (2026-12-24)
+ฐานแอป v0.0.3r ที่ผู้ใช้ตรวจรับ UI และ Layer Rig V9 (V8 ผู้ใช้ยืนยันผ่าน; V9 แสดงผลและวัดรอบวาดบน iPad 24 รอบ/วินาทีใน High แต่ยังไม่ตรวจครบ). เลือกชื่อ v0.0.3t เพื่อไม่ทับงาน VIS-03C v0.0.3s ที่ยังไม่ส่งมอบ; พัก VIS-03C และไม่รวมการเปลี่ยนแปลงที่ยังไม่ได้ตรวจรับนั้น. รวม renderer V9 ไว้ใน index.html (Shadow DOM, โหลด asset เมื่อรับสาย) และรักษา Rig Lab เดิม. หน้าคอลแสดงเฉพาะรวม 5 ชั้น+seam+stability; หยุด renderer เก่าเมื่อ V9 พร้อม; มีภาพสำรองเดิมถ้าโหลดไม่ได้. ปุ่มสีหน้า พยักหน้า ทดลองปาก, Auto/High/Balanced/Eco, รอบวาด Canvas และเสียงตัวอย่างอังกฤษในเครื่องซึ่งขยับปากตามระดับเสียง (ไม่ใช่ phoneme). เสียง TTS ไทยเดิมใช้ local voice เท่านั้นและรูปปากจำลอง ไม่ได้วิเคราะห์ waveform ของ TTS. ไม่เปิดไมค์. หยุดการเคลื่อนไหวและเสียงเมื่อวางสาย/ซ่อนหน้า; กล้องหลัง, frame capture, Smart/Eco, chat และ Vision Lab คงไว้. ไม่เรียก AI อัตโนมัติ. FREE_PLAN_CONFIRMED=no และ VISION_ENABLED=no ยังเดิม; version Worker เปลี่ยนเพื่อให้ diagnostic ตรงกันเท่านั้น. Android versionCode 23; ไม่เพิ่ม permission; root/web เหมือนกัน.
+ทดสอบ Chromium (mock storage/camera, no outbound requests): integration 18/18, Smart Vision 25/25, Vision Lab 14/14 (mock fetch), preflight 26/26 รวม Worker mock 4/4. ไม่ได้รัน 123 รายการ V9 standalone ซ้ำทั้งชุด; ไม่ได้ตรวจ full legacy rig regression, กล้อง/เสียงบนเครื่องจริง, FPS Android, APK, Deploy, หรือ inference จริง. ค่า API 0 บาท. ภาพหน้าคอลใช้กล้องสังเคราะห์ และ Eco ภาพมีความละเอียดลดลง. รุ่นนี้เป็น prototype 2D raster warp ไม่ใช่คุณภาพ Live2D มืออาชีพ. ผู้ใช้ยังรายงานความไม่เป็นธรรมชาติ; ไม่ปิดงานคุณภาพกราฟิก. แผน Phase II วาดแยกชิ้นส่วนละเอียดและสร้าง rig/keyforms, Phase III ปรับ animation/viseme และ performance. สมองพักรอ PC ตามคำสั่งเดิม; จากนั้นพัฒนาคู่กราฟิกได้เมื่ออนุมัติ; ประเมินงบเทียบ Plus ก่อนจ่าย. PLY-03 ยังไม่ปิด.
+GitHub Pages UI หลัง build https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003t ; iPad Ready 4 ไฟล์ root; Cloudflare ไม่อัปเดตตอนนี้. Next: ตรวจรับหน้าคอลบนมือถือจริง จากนั้น Phase II โมเดล 2D และ PC setup/AI ที่พักไว้.
+Commit: feat(ploy): integrate Layer Rig V9 into private video call (RIG-L07)
+
+PASS lazy initialization
+PASS V9 visible, legacy stopped
+PASS complete stable layer
+PASS motion active
+PASS Eco selected
+PASS expression forwarded
+PASS nod command
+PASS mouth demo
+PASS audio drives mouth
+PASS sample stops
+PASS camera and avatar visible
+PASS frame capture works
+PASS motion off
+PASS motion on
+PASS hangup stops loops and camera
+PASS second call resumes
+PASS no network
+PASS no JS errors

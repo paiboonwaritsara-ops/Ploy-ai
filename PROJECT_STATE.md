@@ -141,3 +141,12 @@ Commit: feat(ploy): add private in-call frame capture and review (VIS-02)
 - Docs: https://developers.cloudflare.com/workers-ai/models/gemma-4-26b-a4b-it/ ; https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/ ; https://developers.cloudflare.com/workers-ai/platform/pricing/ .
 
 Commit: feat(ploy): add smart local vision and guarded image question endpoint (VIS-03A)
+
+## v0.0.3r — VIS-03B Vision AI Integration Readiness
+PLOY AI v0.0.3r | VIS-03B Vision AI Integration Readiness
+ฐาน v0.0.3q PC Full; คง Smart/Eco, กล้อง, frame capture, call, rig และแชทเดิม. VIS-01 ผู้ใช้ตรวจรับแล้ว; VIS-02/03A ยังไม่มีการยืนยันครบ. PLY-03 AI จริงยังรอ Deploy.
+เพิ่มหน้า ตรวจความพร้อม > Vision AI: ภาพวงกลมแดงซ้าย สี่เหลี่ยมน้ำเงินขวา สร้างด้วย Canvas ในเครื่อง; ไม่ใช้กล้อง/ข้อมูลส่วนตัว. ปลดล็อกใน Worker หรือ APK ก่อน ตรวจรุ่น 0.0.3r + Vision flag + โควตาคงเหลือผ่าน /api/unlock (อ่านเท่านั้น ไม่เรียกโมเดล). ต้องติ๊กยืนยันก่อนส่งภาพหนึ่งครั้ง; ส่งแล้วต้องตรวจสถานะและติ๊กใหม่; ไม่ retry อัตโนมัติ. แสดงเวลาตอบกลับจริงฝั่ง client และจำนวนคำขอแอปเหลือ, ไม่ใช่ Neurons. คำตอบต้องตรวจความถูกต้องด้วยตนเอง. การหยุดรอไม่ได้รับประกันยกเลิก inference ที่ส่งไปแล้ว. ล็อก/ปิด Cloud/ซ่อนหน้าล้าง consent.
+Worker quota อ่านสถานะโดย GET ภายใน Durable Object โดยไม่เพิ่ม counter; คงเพดานรวม 20 ครั้ง/วัน UTC; นับก่อนเรียกโมเดลรวมคำขอที่ล้มเหลว. ถ้าโมเดลต้องใช้ Paid ให้แสดงข้อผิดพลาด ไม่อัปเกรด/ไม่ fallback. FREE_PLAN_CONFIRMED=no, VISION_ENABLED=no คงเดิม. แผน Free ต้องยืนยันด้วยตนเอง ไม่ได้ตรวจ Billing API. ค่า Neurons ดู Dashboard ของบัญชีจริง, ไม่ใช้จำนวนคำขอแทนยอดค่าใช้จ่าย. ใช้ Free เท่านั้น; ประเมินเทียบ Plus ก่อนจ่าย.
+Android versionCode 22; versionName 0.0.3r; root/web เหมือนกัน. ไม่เพิ่ม permission. GitHub Pages ใช้ทดสอบ UI เท่านั้น: https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003r . Cloudflare ยังไม่อัปเดต. ไม่มีการเรียก AI จริง, deploy, ทดสอบกล้องจริง, APK, หรือ full graphics regression. ทดสอบ mock preflight 26/26, Worker 4/4, Vision Lab 14/14, Smart camera 25/25 (ก่อนปรับ CSS disabled เล็กน้อย; Lab ตรวจซ้ำหลังปรับ). งบ API ทดสอบ 0 บาท.
+ถัดไป: VIS-03B ตรวจ inference จริงผ่าน Worker Free เมื่อ PC พร้อม, ตรวจคำตอบและ latency, วัด Neurons จาก Dashboard ก่อนเปิด VIS-04 ข้อความ/เสียง; Smart auto-upload ยังปิด, RIG-06 พัก. ไม่ถือว่าผ่าน PLY-03 หรือ VIS-03B จริง. ไม่แทรก N-ORIGIN.
+Commit: feat(ploy): add consent-gated vision diagnostic and read-only quota status (VIS-03B)

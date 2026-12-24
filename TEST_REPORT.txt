@@ -1,7 +1,86 @@
-v0.0.3q | VIS-03A
-Preflight 25/25 PASS; Worker mock 3/3 PASS; Chromium synthetic camera/UI 25/25 PASS.
-No real AI or external network in UI tests; actual cloud vision, Android camera and APK, full graphics regression not tested.
+PLOY AI v0.0.3r | VIS-03B Vision AI Integration Readiness
+ฐาน v0.0.3q PC Full; คง Smart/Eco, กล้อง, frame capture, call, rig และแชทเดิม. VIS-01 ผู้ใช้ตรวจรับแล้ว; VIS-02/03A ยังไม่มีการยืนยันครบ. PLY-03 AI จริงยังรอ Deploy.
+เพิ่มหน้า ตรวจความพร้อม > Vision AI: ภาพวงกลมแดงซ้าย สี่เหลี่ยมน้ำเงินขวา สร้างด้วย Canvas ในเครื่อง; ไม่ใช้กล้อง/ข้อมูลส่วนตัว. ปลดล็อกใน Worker หรือ APK ก่อน ตรวจรุ่น 0.0.3r + Vision flag + โควตาคงเหลือผ่าน /api/unlock (อ่านเท่านั้น ไม่เรียกโมเดล). ต้องติ๊กยืนยันก่อนส่งภาพหนึ่งครั้ง; ส่งแล้วต้องตรวจสถานะและติ๊กใหม่; ไม่ retry อัตโนมัติ. แสดงเวลาตอบกลับจริงฝั่ง client และจำนวนคำขอแอปเหลือ, ไม่ใช่ Neurons. คำตอบต้องตรวจความถูกต้องด้วยตนเอง. การหยุดรอไม่ได้รับประกันยกเลิก inference ที่ส่งไปแล้ว. ล็อก/ปิด Cloud/ซ่อนหน้าล้าง consent.
+Worker quota อ่านสถานะโดย GET ภายใน Durable Object โดยไม่เพิ่ม counter; คงเพดานรวม 20 ครั้ง/วัน UTC; นับก่อนเรียกโมเดลรวมคำขอที่ล้มเหลว. ถ้าโมเดลต้องใช้ Paid ให้แสดงข้อผิดพลาด ไม่อัปเกรด/ไม่ fallback. FREE_PLAN_CONFIRMED=no, VISION_ENABLED=no คงเดิม. แผน Free ต้องยืนยันด้วยตนเอง ไม่ได้ตรวจ Billing API. ค่า Neurons ดู Dashboard ของบัญชีจริง, ไม่ใช้จำนวนคำขอแทนยอดค่าใช้จ่าย. ใช้ Free เท่านั้น; ประเมินเทียบ Plus ก่อนจ่าย.
+Android versionCode 22; versionName 0.0.3r; root/web เหมือนกัน. ไม่เพิ่ม permission. GitHub Pages ใช้ทดสอบ UI เท่านั้น: https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003r . Cloudflare ยังไม่อัปเดต. ไม่มีการเรียก AI จริง, deploy, ทดสอบกล้องจริง, APK, หรือ full graphics regression. ทดสอบ mock preflight 26/26, Worker 4/4, Vision Lab 14/14, Smart camera 25/25 (ก่อนปรับ CSS disabled เล็กน้อย; Lab ตรวจซ้ำหลังปรับ). งบ API ทดสอบ 0 บาท.
+ถัดไป: VIS-03B ตรวจ inference จริงผ่าน Worker Free เมื่อ PC พร้อม, ตรวจคำตอบและ latency, วัด Neurons จาก Dashboard ก่อนเปิด VIS-04 ข้อความ/เสียง; Smart auto-upload ยังปิด, RIG-06 พัก. ไม่ถือว่าผ่าน PLY-03 หรือ VIS-03B จริง. ไม่แทรก N-ORIGIN.
+Commit: feat(ploy): add consent-gated vision diagnostic and read-only quota status (VIS-03B)
 
+PASS Node >= 20
+PASS Required paths
+PASS Root and web UI identical
+PASS UI version and backup preserved
+PASS Android version and asset sync
+PASS Worker remains disabled by default
+PASS No bundled local secret files
+PASS Embedded JS syntax
+PASS Android API allowlist and INTERNET permission
+PASS Face Call UI present
+PASS VTuber local motion and speech guard
+PASS Local call lifecycle present
+PASS Fullscreen call dialog present
+PASS Clean call controls
+PASS Render Core local rig
+PASS RIG-02 independent raster layers and lab
+PASS RIG-03 mouth presets and local sequence
+PASS RIG-03A single mouth patch and comparison
+PASS RIG-04 expression presets and single mouth compositor
+PASS RIG-05 bounded head warp and local nod lifecycle
+PASS RIG-05A rigid facial core
+PASS VIS-01 local camera and permission scope
+PASS VIS-02 local frame lifecycle
+PASS VIS-03A disabled by default and local smart detector
+PASS VIS-03B synthetic probe and explicit consent
+TAP version 13
+# Subtest: guard, auth, origin, unlock, validation, model and quota
+ok 1 - guard, auth, origin, unlock, validation, model and quota
+  ---
+  duration_ms: 86.208656
+  type: 'test'
+  ...
+# Subtest: Android CORS narrow allowlist; auth remains required; preflight uses no AI
+ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no AI
+  ---
+  duration_ms: 7.510872
+  type: 'test'
+  ...
+# Subtest: Vision disabled, authenticated, same shared quota, image validation and bounded payload
+ok 3 - Vision disabled, authenticated, same shared quota, image validation and bounded payload
+  ---
+  duration_ms: 47.233979
+  type: 'test'
+  ...
+# Subtest: Read-only authenticated quota status, version, failure and paid-model stop
+ok 4 - Read-only authenticated quota status, version, failure and paid-model stop
+  ---
+  duration_ms: 7.352128
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 301.021226
+PASS Worker mock test
+Preflight PASS (local only; no deploy or real AI).
+PASS public UI cannot call API
+PASS fixture is synthetic
+PASS read-only status request
+PASS consent required
+PASS explicit consent enables probe
+PASS only one synthetic image request
+PASS shows remaining and latency
+PASS consent consumed, repeat disabled
+PASS must check again before retry
+PASS old version blocked
+PASS empty quota blocks probe
+PASS lock clears authorization and consent
+PASS no outbound network
+PASS no page errors
 PASS secure-context mock
 PASS no camera at launch
 PASS no automatic camera on call

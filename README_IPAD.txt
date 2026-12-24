@@ -1,6 +1,5 @@
-PLOY AI v0.0.3q | VIS-03A Smart Live Vision
-แตก ZIP แล้วอัปโหลด 4 ไฟล์ทั้งหมดเข้า GitHub เดิม
-Commit: feat(ploy): add smart local vision and guarded image question endpoint (VIS-03A)
-https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003q
-โทร > กล้องหลัง > Smart/Eco > จับภาพ > ถามจากภาพ > ยืนยัน (GitHub Pages ไม่ส่งภาพจริง) > ปิด/วางสาย
-Smart ตรวจความเปลี่ยนแปลงระดับพิกเซลในเครื่อง ไม่วิเคราะห์ความหมาย ไม่ส่งอัตโนมัติ. Cloudflare ยังไม่ต้องอัปเดต. เก็บชุด PC Full ไว้.
+PLOY AI v0.0.3r | VIS-03B Vision AI Integration Readiness
+แตก ZIP แล้วอัปโหลดทั้ง 4 ไฟล์เข้า GitHub เดิม. Cloudflare ยังไม่ต้องอัปเดต.
+Commit: feat(ploy): add consent-gated vision diagnostic and read-only quota status (VIS-03B)
+https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003r
+หน้าแรก > ตรวจความพร้อม > Vision AI. ดูภาพวงกลมแดงและสี่เหลี่ยมน้ำเงิน; กดตรวจสถานะ ต้องแจ้งว่าใช้ Worker/APK และปลดล็อกก่อน. ติ๊กยืนยันแล้วปุ่มส่งยังต้องไม่เปิดบน GitHub Pages. ทดสอบกล้องและหน้าคอลเดิมได้. ไม่ส่งภาพจริงจาก Pages. เก็บชุด PC Full ไว้.

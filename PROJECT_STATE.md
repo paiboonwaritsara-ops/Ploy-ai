@@ -98,3 +98,13 @@ Commit: fix(ploy): replace overlapping mouth layers with seam-based rendering (R
 - ถัดไป RIG-05 Head Motion หลังตรวจรับ RIG-04. PLY-02/03 สมอง AI จริง/APK ยังไม่ครบ, PLY-04 ยังไม่เริ่ม.
 
 Commit: feat(ploy): add six facial expressions with single-mouth compositing (RIG-04)
+
+## v0.0.3n — RIG-05 Head Motion (PLOY Render Core 0.5)
+- Base v0.0.3m PC Full; user confirmed v0.0.3m passed, authorized RIG-05. RIG-04 accepted; RIG-02 partial acceptance remains recorded. PLY-02/03 live AI and APK acceptance not complete.
+- Canvas inverse 2D warp of the composited face, bounded region x=20..529, y=0..325, feathered edges and fixed pixels outside; roll +/- ~6 degrees, simulated yaw and pitch. No separate mouth overlays; face and expression compositor preserved. These are approximate raster deformations, not 3D rotation.
+- Rig Lab adds three signed sliders and reset, a local nod demo with 1700 ms duration, and mobile close-up preview. Call adds nod button, resets/stops on motion off or call end; respects reduced motion. No new AI, mic, camera or paid services. Android versionCode 17. Root/web UI identical.
+- Preflight 21/21 (including Worker mock 2/2); new Chromium head tests 21/21 on final source, local set_content with mocked localStorage, no network. Existing regression suite passed 49 checks before execution timeout (last reduced-motion check not reached in that run); new head tests separately verify reduced-motion call and lab. Final minor mobile close-up UI change followed by successful head tests; full regression suite not rerun after this change. No deployment, actual APK, physical device, FPS, actual AI or live voice test. User acceptance of visual naturalness pending.
+- GitHub Pages test after build: https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003n . iPad Ready four root files; PC Full keep for build/deploy. Cloudflare unchanged. Additional API spend 0 baht; compare paid options to Plus first. Android-first.
+- Next RIG-06 hair motion after acceptance. No PLY-04 yet.
+
+Commit: feat(ploy): add bounded 2D head motion and nod preview (RIG-05)

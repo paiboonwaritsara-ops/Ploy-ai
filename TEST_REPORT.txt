@@ -1,5 +1,5 @@
-PLOY AI v0.0.3m | RIG-04
-Base v0.0.3l1 PC Full. Android versionCode 16.
+PLOY AI v0.0.3n | RIG-05
+Base v0.0.3m PC Full. Android versionCode 17.
 PASS Node >= 20
 PASS Required paths
 PASS Root and web UI identical
@@ -19,17 +19,18 @@ PASS RIG-02 independent raster layers and lab
 PASS RIG-03 mouth presets and local sequence
 PASS RIG-03A single mouth patch and comparison
 PASS RIG-04 expression presets and single mouth compositor
+PASS RIG-05 bounded head warp and local nod lifecycle
 TAP version 13
 # Subtest: guard, auth, origin, unlock, validation, model and quota
 ok 1 - guard, auth, origin, unlock, validation, model and quota
   ---
-  duration_ms: 54.487269
+  duration_ms: 49.41981
   type: 'test'
   ...
 # Subtest: Android CORS narrow allowlist; auth remains required; preflight uses no AI
 ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no AI
   ---
-  duration_ms: 4.053053
+  duration_ms: 3.768683
   type: 'test'
   ...
 1..2
@@ -40,11 +41,35 @@ ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no A
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 134.224245
+# duration_ms 118.126916
 PASS Worker mock test
 Preflight PASS (local only; no deploy or real AI).
 
-Chromium UI tests:
+New head Chromium tests (final):
+PASS bounded #headRoll -100
+PASS bounded #headRoll 100
+PASS bounded #headYaw -100
+PASS bounded #headYaw 100
+PASS bounded #headPitch -100
+PASS bounded #headPitch 100
+PASS six distinct poses
+PASS reset
+PASS combined head mouth expression
+PASS full reset
+PASS lab nod moves
+PASS lab nod ends
+PASS leave stops lab
+PASS call nod moves
+PASS call nod ends
+PASS motion off resets
+PASS hangup stops
+PASS reduced lab
+PASS reduced call
+PASS no page errors
+PASS no network
+TOTAL 21
+
+Existing regression run before final close-up preview tweak (49 PASS; execution timeout; not a full pass):
 MODE set_content + localStorage mock
 PASS version
 PASS three raster layers
@@ -95,7 +120,5 @@ PASS cancel ringing
 PASS no page errors
 PASS no external requests
 PASS lab reduced motion
-PASS reduced motion
-TOTAL 50
 
-No deployment, physical device, APK build, live AI, real voice, FPS or real persistence verification. Expression naturalness subject to user acceptance.
+No deployment, physical device, APK build, live AI, actual voice, FPS, or real persistence verification.

@@ -1,19 +1,6 @@
-v0.0.3: Node syntax and Worker mock unit test PASS: disabled config, auth, cross-origin rejection, unlock, input validation, model call and cap 20, assets. AI binding and Durable Object storage mocked; no real AI usage. Browser navigation blocked by environment; see note in final. Android not built/tested. PLY-02 partial user acceptance only. Live HTTPS v0.0.3 not deployed.
-Chromium set_content mobile harness PASS: demo send, navigation, token unlock, mock cloud reply and new room isolation; localStorage and fetch mocked, HTTPS guard overridden in harness only. No page JS errors in this run. Actual persistence and deployed HTTPS remain untested for v0.0.3.
-
---- v0.0.3a ---
-PASS node --check embedded JavaScript.
-PASS node --test tests/worker.test.mjs (1 suite, mock Worker).
-PASS Chromium DOM harness (390x844): demo send, in-memory storage, local diagnostics, mocked 401 API response with no token/chat, disabled Plus/Ollama, room create/rename/delete, no JS errors.
-BLOCKED direct navigation HTTPS, localhost and file URLs by environment policy. Real localStorage persistence and deployed network not verified in this run. No live AI request, deployment or APK build.
-
---- v0.0.3b ---
-PASS node --check embedded JS.
-PASS existing Worker mock suite (unchanged Worker).
-PASS Chromium mobile DOM harness (390x844): demo send, backup JSON download and contents, malformed file rejection, explicit confirmation, cancellation, restore and storage value, no page errors. Harness uses in-memory localStorage; real origin navigation/reload unavailable.
-NOT TESTED: real cross-device transfer, Chrome on iPad, APK file chooser/download, deployed HTTPS, AI inference. No deployment or live AI call.
-
---- v0.0.3c ---
+PLOY AI v0.0.3d — local source checks only
+Chromium navigation blocked ERR_BLOCKED_BY_ADMINISTRATOR; no live browser/WebView verification.
+No Android SDK build, no deployment, no actual AI requests.
 PASS Node >= 20
 PASS Required paths
 PASS Root and web UI identical
@@ -22,23 +9,28 @@ PASS Android version and asset sync
 PASS Worker remains disabled by default
 PASS No bundled local secret files
 PASS Embedded JS syntax
+PASS Android API allowlist and INTERNET permission
 TAP version 13
 # Subtest: guard, auth, origin, unlock, validation, model and quota
 ok 1 - guard, auth, origin, unlock, validation, model and quota
   ---
-  duration_ms: 59.27071
+  duration_ms: 59.949452
   type: 'test'
   ...
-1..1
-# tests 1
+# Subtest: Android CORS narrow allowlist; auth remains required; preflight uses no AI
+ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no AI
+  ---
+  duration_ms: 5.021466
+  type: 'test'
+  ...
+1..2
+# tests 2
 # suites 0
-# pass 1
+# pass 2
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 140.857566
+# duration_ms 152.458696
 PASS Worker mock test
 Preflight PASS (local only; no deploy or real AI).
-
-NOT TESTED: live deployment, billing, real AI, actual localStorage migration, Android build/device, APK file picker. No network calls in preflight. UI code unchanged from v0.0.3b except version/phase text.

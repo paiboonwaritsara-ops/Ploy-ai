@@ -1,5 +1,5 @@
-PLOY AI v0.0.3c | iPad Ready
-แตก ZIP อัปโหลดทั้ง 4 ไฟล์เข้า root ของ GitHub Ploy-ai เดิม. ไม่ deploy Cloudflare ตอนนี้.
-Commit: chore(ploy): consolidate PC sources and add offline preflight (PLY-03C)
-เก็บ PC Full PATCH แยกไว้สำหรับ PC; ไม่ต้องอัปโหลด ZIP ฉบับเต็มผ่าน iPad. UI/เอกสารชุดนี้อย่างเดียวไม่สามารถ deploy Worker AI.
-เว็บไซต์เดิม https://ploy-ai.paiboonwaritsara.workers.dev/ ยังเป็นรุ่นล่าสุดที่ยืนยัน v0.0.2a.
+PLOY AI v0.0.3d | PLY-03D Android AI Link — iPad Ready
+แตก ZIP อัปโหลดทั้ง 4 ไฟล์เข้า root GitHub Ploy-ai เดิมเท่านั้น ไม่ deploy Cloudflare จากชุดนี้
+Commit: feat(ploy): enable restricted Android AI connection (PLY-03D)
+เก็บ PC Full PATCH รุ่นเดียวกันแยกไว้สำหรับ PC; ชุดนี้ไม่รวม Worker และ Android build
+เว็บไซต์ https://ploy-ai.paiboonwaritsara.workers.dev/ ยังเป็น v0.0.2a ตามการยืนยันล่าสุด ไม่ได้ deploy จากแชท

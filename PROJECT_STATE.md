@@ -16,3 +16,9 @@
 - เพิ่มส่งออก/นำเข้าประวัติ JSON แบบ local-only, preview, explicit replace, schema validation, ไม่รวมรหัสหรือ settings; รักษา key เดิม
 - iPad Ready root only; ไม่ deploy Cloudflare ตอนนี้. บน PC ใช้ v0.0.3 full PATCH + ไฟล์ชุด v0.0.3b ล่าสุดทับ root และ web/index.html ตามคู่มือ
 - Live URL ยังเป็น v0.0.2a ตามหลักฐานล่าสุด. ฟีเจอร์ backup จะใช้กับประวัติเก่าบน iPad ได้หลัง deploy รุ่นใหม่ที่ origin เดิมและเปิดบน iPad เดิมก่อนย้าย. PLY-02/03 ยังรอตรวจรับจริง, APK แยก, PLY-04 ยังไม่เริ่ม.
+
+## v0.0.3c — PLY-03C PC Integration
+- รวม v0.0.3 full + UI/data transfer v0.0.3b; root/web ตรงกัน, Android versionCode 5 และ versionName 0.0.3c; ชื่อ artifact อัปเดต. Worker/โควตาเดิมไม่แก้.
+- เพิ่ม tools/preflight.mjs และ PC_START.txt. ค่า FREE_PLAN_CONFIRMED=no. ไม่ deploy/เรียก AI/Build APK จากแชท.
+- v0.0.3b ยังไม่ยืนยันอัปโหลดหรือใช้งานจริง; PLY-03C เตรียมชุดแล้ว รอติดตั้ง PC. เว็บล่าสุดที่ผู้ใช้ยืนยัน v0.0.2a. PLY-02 4/10 ตามภาพล่าสุด; PLY-03D และ APK รอตรวจรับ.
+- iPad Ready มีเพียง 4 ไฟล์ root; ไม่ใช้ deploy. ชุด PC Full เป็นฐานรวมล่าสุด.

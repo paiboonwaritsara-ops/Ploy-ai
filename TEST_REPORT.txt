@@ -12,3 +12,33 @@ PASS node --check embedded JS.
 PASS existing Worker mock suite (unchanged Worker).
 PASS Chromium mobile DOM harness (390x844): demo send, backup JSON download and contents, malformed file rejection, explicit confirmation, cancellation, restore and storage value, no page errors. Harness uses in-memory localStorage; real origin navigation/reload unavailable.
 NOT TESTED: real cross-device transfer, Chrome on iPad, APK file chooser/download, deployed HTTPS, AI inference. No deployment or live AI call.
+
+--- v0.0.3c ---
+PASS Node >= 20
+PASS Required paths
+PASS Root and web UI identical
+PASS UI version and backup preserved
+PASS Android version and asset sync
+PASS Worker remains disabled by default
+PASS No bundled local secret files
+PASS Embedded JS syntax
+TAP version 13
+# Subtest: guard, auth, origin, unlock, validation, model and quota
+ok 1 - guard, auth, origin, unlock, validation, model and quota
+  ---
+  duration_ms: 59.27071
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 140.857566
+PASS Worker mock test
+Preflight PASS (local only; no deploy or real AI).
+
+NOT TESTED: live deployment, billing, real AI, actual localStorage migration, Android build/device, APK file picker. No network calls in preflight. UI code unchanged from v0.0.3b except version/phase text.

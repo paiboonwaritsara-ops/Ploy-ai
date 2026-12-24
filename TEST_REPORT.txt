@@ -1,12 +1,18 @@
-v0.0.3o VIS-01 | local validation
-Base: v0.0.3n1 PC Full; root/web identical. Worker unchanged. Android CAMERA manifest and restricted video-only WebChromeClient runtime permission added; native build and permissions not tested.
-Preflight: 23/23 (including Worker mock 2/2). Chromium: 12/12 camera lifecycle checks, set_content, mocked secure context and localStorage; mocked getUserMedia returns real canvas captureStream track with synthetic frames; no physical camera. Direct HTTPS navigation was blocked (ERR_BLOCKED_BY_ADMINISTRATOR). No new outgoing requests or JS errors during test. Full rig regression suite not rerun. API calls 0. No deployment, APK build, actual camera or FPS test. Screenshot uses synthetic camera image.
+v0.0.3p VIS-02 | Local tests
+Base v0.0.3o PC Full. Root/web identical. Android versionCode 20; no new permissions. Worker unchanged.
+Preflight 24/24 (Worker mock 2/2); Chromium mock 18/18, 393x873, set_content, synthetic canvas stream, mock localStorage and secure context. Initial test harness string predicate hit CSP; reran with function predicate, all 18 passed. No outbound requests or JS errors. No real camera/device/deployment/APK/AI or full rig regression tests. API calls 0.
 PASS secure-context mock
 PASS no camera at launch
 PASS no automatic camera on call
 PASS rear requested, no audio
 PASS live local fake stream
 PASS preview and avatar visible
+PASS capture freezes actual synthetic frame
+PASS frozen view with avatar
+PASS capture leaves live track active
+PASS retake clears frame and resumes video
+PASS discard removes captured frame
+PASS second capture works
 PASS close stops tracks and clears video
 PASS hangup stops tracks
 PASS permission refusal handled

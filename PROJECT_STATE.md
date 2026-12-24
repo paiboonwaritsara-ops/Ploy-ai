@@ -123,3 +123,10 @@ Commit: fix(ploy): stabilize facial proportions during head motion (RIG-05A)
 - Preflight 23/23 including Worker mock 2/2; Chromium camera mock 12/12 with canvas stream, mocked secure context and localStorage; HTTPS navigation blocked. No new outbound requests/JS errors in test; no full rig regression rerun. No real camera, FPS, deploy or APK. API cost in test 0; paid services require approval after comparing Plus.
 - GitHub Pages after successful build https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003o ; Cloudflare unchanged. Next VIS-02 explicit local frame capture after device acceptance, then VIS-03 consent + vision AI.
 Commit: feat(ploy): add private rear camera preview during calls (VIS-01)
+
+## v0.0.3p — VIS-02 Frame Capture
+- ผู้ใช้ยืนยัน v0.0.3o ผ่าน; VIS-01 ตรวจรับตามผู้ใช้ ไม่ใช่ PLY-03 AI/APK ผ่าน. ฐาน v0.0.3o PC Full.
+- เพิ่มปุ่มจับภาพในหน้าต่างกล้องระหว่างสาย, ภาพนิ่งบน canvas หนึ่งภาพใน RAM, แสดงขนาดจริง จำกัดด้านยาว 1280 px ไม่ upscale, ถ่ายใหม่/ลบภาพกลับภาพสด. กล้องยังเปิดขณะดูภาพนิ่งและแจ้งชัดเจน; ปิดกล้อง/วางสาย/ซ่อนหน้าแล้วล้าง canvas และหยุด tracks. ไม่บันทึกไฟล์/ประวัติ/ส่งภาพหรือเรียก AI. ไม่มี permission ใหม่; Worker ไม่แก้.
+- Preflight 24/24 รวม Worker mock 2/2; Chromium camera/frame mock 18/18 ด้วย synthetic canvas stream, secure-context/localStorage mock, no outgoing requests. Full rig regression, physical camera/OPPO, deployment, APK and actual AI not tested. Android versionCode 20; root/web identical. ค่า API ทดสอบ 0 บาท.
+- iPad Ready 4 ไฟล์ root; PC Full สำหรับ build/deploy. GitHub Pages หลัง build https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003p ; Cloudflare ไม่อัปเดต. Next VIS-03 vision AI consent/quota/cost review before paid service. RIG-06 paused, PLY-02/03 not complete; PLY-04 not started.
+Commit: feat(ploy): add private in-call frame capture and review (VIS-02)

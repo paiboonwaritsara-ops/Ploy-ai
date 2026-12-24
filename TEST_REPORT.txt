@@ -1,15 +1,5 @@
-PLOY AI v0.0.3h | PLY-03H
-Preflight: 14/14 PASS including Worker mock tests 2/2.
-Chromium UI via set_content with in-memory localStorage; 393x873 and 1280x800: 11/11 PASS.
-1 Exclusive full-screen ringing dialog, no chat input
-2 Answered portrait and existing chat controls
-3 Send simulated chat inside call
-4 Call timer
-5 Motion toggle
-6 Hang up, return home, clear timers and audio handle
-7 Cancel before auto answer
-8 Escape returns to Face Call
-9 Pagehide ends call
-10 No page errors or network requests in this test
-11 Desktop modal and hangup
-Limitations: no physical device, real storage reload, real TTS, HTTPS deployment, APK build or live AI tested. No paid API invoked.
+PLOY AI v0.0.3j | PLY-03J Render Core 0.1
+Base: v0.0.3i PC Full PATCH. Root and web identical; Android versionCode 12.
+Node preflight: 16/16 checks PASS (includes Worker mock 2/2). JS syntax PASS.
+Chromium mobile viewport 393x873: 17/17 PASS (set_content + localStorage mock after local HTTP navigation blocked). Version, ring, canvas active, mic/camera disabled, mouth demo, eye demo, demo ends, motion off/neutral, loop stopped, motion on, chat panel, mock reply, hangup, cancel ringing, no page errors, no external HTTP requests, reduced motion.
+No live AI or paid requests; no deploy, APK build, device/real TTS or persistent reload test. No measured FPS or facial realism acceptance. Canvas draws local warp from single portrait, approximate eyelid compression and lip stretch; no layered art, speech-amplitude/phoneme sync, or real Live2D.

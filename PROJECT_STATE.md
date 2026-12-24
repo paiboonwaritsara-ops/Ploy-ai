@@ -52,3 +52,14 @@
 - Android-first; versionCode 10; root/web ตรงกัน; Worker, quota, storage keys, permissions เดิม. ไม่เปิดไมค์/กล้องหรือ AI อัตโนมัติ. ค่า API เพิ่ม 0 บาทในการทดสอบ; ประเมินเทียบ Plus ก่อนอนุมัติค่าใช้จ่าย.
 - Preflight 14/14 (Worker mock 2/2); Chromium 11/11 ผ่านด้วย set_content และ localStorage จำลอง ที่ 393x873 และ desktop 1280x800; ไม่มี network request หรือ pageerror ในชุดทดสอบ. ยังไม่ได้ deploy, APK build, เสียงจริง, การเชื่อม AI หรือทดสอบมือถือจริง. PLY-02/03 ยังไม่ปิด; PLY-04 ยังไม่เริ่ม.
 - iPad Ready 4 ไฟล์ root; PC Full เป็นฐานล่าสุด. GitHub Pages https://paiboonwaritsara-ops.github.io/Ploy-ai/ หลังอัปโหลดและ build ผ่าน. Cloudflare ยังเป็นรุ่นเดิมตามหลักฐานล่าสุด.
+
+## v0.0.3i — PLY-03I Clean Call UI
+- ผู้ใช้แสดงหน้ารับสาย v0.0.3h บน GitHub Pages และขอแถบควบคุมคล้าย LINE; อนุมัติเริ่มแพตช์ถัดไป. ปรับหน้ารับสายเป็นภาพใบหน้าใหญ่ ปุ่มกลม แชท/คำบรรยายเปิดตามต้องการ ซ่อนแถบอัตโนมัติ แต่คงปุ่มวางสาย. ไมค์/กล้องยังปิด.
+- Preflight 15/15 (Worker mock 2/2), Chromium 13/13 ผ่านแบบ set_content/localStorage จำลอง; ไม่พบ network request ในชุดทดสอบ. ยังไม่ได้ deploy, APK build, AI จริงหรือทดสอบเครื่องจริง. PLY-02/03 ยังไม่ปิด; PLY-04 ยังไม่เริ่ม.
+- Android-first; versionCode 11; root/web ตรงกัน. iPad Ready 4 ไฟล์ root; PC Full เป็นฐานล่าสุด. GitHub Pages ทดสอบ UI หลัง build; Cloudflare ยังไม่อัปเดต.
+- แนวทางกราฟิกที่เสนอ: เริ่มแยกชิ้นส่วนภาพและ custom 2D rig ฟรี; ประเมิน Live2D SDK และเงื่อนไข AI/chatbot ก่อนนำมาใช้หรือเผยแพร่; ยังไม่ได้ติดตั้งหรือผูก rig จริง. เปรียบเทียบค่าใช้จ่ายกับ Plus ก่อนอนุมัติ.
+
+## v0.0.3j — PLY-03J PLOY Render Core 0.1
+- ผู้ใช้อนุมัติเริ่ม Render Core แบบฟรี; ฐาน PC Full v0.0.3i. ใช้ภาพแม่หญิงระยะใกล้ที่สร้างล่าสุดเฉพาะหน้ารับสาย; ภาพเต็มตัวและระบบเดิมคงไว้. Canvas 2D warp เฉพาะดวงตา/ปาก (ไม่ใช่ rig แยกชั้นจริง), หรี่ตาอัตโนมัติ, ปุ่มทดสอบหน้า 2 วินาที, ขยับปากแบบจังหวะเมื่อ local Thai TTS เริ่มเล่น (ไม่ใช่ lip sync), หยุดเมื่อปิด motion/วางสาย/ซ่อนหน้า, เคารพ reduced motion. ไมค์/กล้องยังปิด.
+- Preflight 16/16, Worker mock 2/2, Chromium 17/17 ด้วย set_content/localStorage mock เพราะ local HTTP ถูกบล็อก. ไม่พบ network request ในชุดทดสอบ; ไม่ deploy, ไม่ build APK, ไม่ทดสอบเสียงจริงหรือ OPPO. ค่า API ทดสอบ 0 บาท. PLY-02/03 ยังไม่ปิด, PLY-04 ยังไม่เริ่ม.
+- Android-first, versionCode 12, iPad Ready 4 ไฟล์ root, PC Full ล่าสุด; GitHub Pages ทดสอบ UI หลัง deploy ที่ https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003j; Cloudflare ไม่อัปเดต. ต่อไปแยกชั้นใบหน้าและพัฒนา mouth shapes หลังตรวจรับ. ประเมินเทียบ Plus ก่อนจ่ายเพิ่ม.

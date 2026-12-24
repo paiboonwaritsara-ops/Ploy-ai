@@ -10,3 +10,9 @@
 - ล็อกตัวเลือก Plus/Ollama จนกว่าจะเชื่อมจริง; ไม่มีการเปลี่ยน Worker หรือฐานประวัติ
 - อัปโหลดชุด iPad Ready ที่ root ของ GitHub เท่านั้น; เก็บ ZIP v0.0.3 เต็มไว้ เมื่อทำบน PC ให้คัดลอก index.html รุ่นล่าสุดไปแทน web/index.html ด้วยก่อน deploy และรักษาโฟลเดอร์อื่น/ไฟล์ซ่อน
 - Live URL เดิมยัง v0.0.2a ตามการยืนยันล่าสุด; ไม่ deploy จากแชท
+
+## v0.0.3b — PLY-03B Data Transfer
+- ผู้ใช้ยืนยันผ่านขั้นตอน v0.0.3a (การอัปโหลด GitHub); ไม่ใช่การตรวจรับ AI จริงหรือ APK
+- เพิ่มส่งออก/นำเข้าประวัติ JSON แบบ local-only, preview, explicit replace, schema validation, ไม่รวมรหัสหรือ settings; รักษา key เดิม
+- iPad Ready root only; ไม่ deploy Cloudflare ตอนนี้. บน PC ใช้ v0.0.3 full PATCH + ไฟล์ชุด v0.0.3b ล่าสุดทับ root และ web/index.html ตามคู่มือ
+- Live URL ยังเป็น v0.0.2a ตามหลักฐานล่าสุด. ฟีเจอร์ backup จะใช้กับประวัติเก่าบน iPad ได้หลัง deploy รุ่นใหม่ที่ origin เดิมและเปิดบน iPad เดิมก่อนย้าย. PLY-02/03 ยังรอตรวจรับจริง, APK แยก, PLY-04 ยังไม่เริ่ม.

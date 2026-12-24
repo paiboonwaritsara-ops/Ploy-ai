@@ -6,3 +6,9 @@ PASS node --check embedded JavaScript.
 PASS node --test tests/worker.test.mjs (1 suite, mock Worker).
 PASS Chromium DOM harness (390x844): demo send, in-memory storage, local diagnostics, mocked 401 API response with no token/chat, disabled Plus/Ollama, room create/rename/delete, no JS errors.
 BLOCKED direct navigation HTTPS, localhost and file URLs by environment policy. Real localStorage persistence and deployed network not verified in this run. No live AI request, deployment or APK build.
+
+--- v0.0.3b ---
+PASS node --check embedded JS.
+PASS existing Worker mock suite (unchanged Worker).
+PASS Chromium mobile DOM harness (390x844): demo send, backup JSON download and contents, malformed file rejection, explicit confirmation, cancellation, restore and storage value, no page errors. Harness uses in-memory localStorage; real origin navigation/reload unavailable.
+NOT TESTED: real cross-device transfer, Chrome on iPad, APK file chooser/download, deployed HTTPS, AI inference. No deployment or live AI call.

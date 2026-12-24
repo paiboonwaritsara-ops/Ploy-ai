@@ -1,5 +1,7 @@
-PLOY AI v0.0.3a | PLY-03A
-แตก ZIP ชุด iPad Ready เลือกทุกไฟล์ใน ZIP อัปโหลดไป root ของ GitHub Ploy-ai แล้ว Commit: feat(ploy): add deployment readiness diagnostics (PLY-03A)
-ไม่อัปโหลด Cloudflare ตอนนี้ ไม่ต้องสร้าง Worker ใหม่
-เมื่อได้ PC: ใช้ ZIP v0.0.3 ฉบับเต็มเป็นฐาน คัดลอกไฟล์ชุด iPad Ready ทับที่ root และคัดลอก index.html ใหม่นี้ทับ web/index.html ด้วย (Android build ใช้ web/index.html) ก่อน deploy ตาม DEPLOY_PLY03.txt เดิม ตรวจ footer เป็น v0.0.3a
-ไม่มีการเปลี่ยน wrangler.jsonc, Worker, Android หรือ GitHub Actions. เก็บ ZIP v0.0.3 ฉบับเต็มไว้. ห้ามส่งรหัสส่วนตัวหรือ API Key ขึ้น GitHub.
+PLOY AI v0.0.3b | PLY-03B Data Transfer
+แตก ZIP แล้วเลือกทั้ง 4 ไฟล์ อัปโหลดเข้า root GitHub Ploy-ai เดิม
+Commit: feat(ploy): add portable local chat backup and restore (PLY-03B)
+ไม่อัปเดต Cloudflare ตอนนี้. เก็บ v0.0.3 PATCH ฉบับเต็มไว้
+บน PC: แตก v0.0.3 full PATCH แล้วนำ 4 ไฟล์จากชุดนี้ทับ root; คัดลอก index.html ไปทับ web/index.html ด้วยก่อน deploy ตาม DEPLOY_PLY03.txt (ใช้ Worker เดิม)
+หลัง deploy: เปิด URL เดิมบน iPad ที่มีประวัติเดิม > ตั้งค่า > สำรอง / ย้ายแชท > ดาวน์โหลด JSON เก็บไว้ส่วนตัว แล้วนำเข้าใน PC หรือ Android รุ่นที่รองรับ; ห้ามนำ JSON ประวัติขึ้น GitHub. การนำเข้าแทนที่ทั้งหมดเมื่อยืนยันและสำรองข้อมูลปลายทางก่อน.
+ตรวจรับ: ส่งแชทจำลอง, export, preview, cancel, import, reload, invalid JSON ไม่เปลี่ยนข้อมูล; ทดสอบ AI และ APK แยก. ไม่มีการเปลี่ยน Worker/Android/โควตา; AI ยังไม่ผ่านตรวจรับ.

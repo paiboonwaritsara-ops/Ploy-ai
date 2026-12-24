@@ -4,3 +4,9 @@
 - v0.0.3 patch: same-origin Workers AI Gemma 4, server secret, 20 requests/day UTC durable quota, default off, free-plan confirmation required. No paid API, Plus, Ollama or Android network enabled.
 - See DEPLOY_PLY03.txt and TEST_REPORT.txt. No live AI inference/deploy or APK build performed.
 - Roadmap PLY-01–16 remains as previously agreed. Do not start PLY-04 until PLY-03 and remaining PLY-02 web acceptance complete; APK tracked separately.
+
+## v0.0.3a — PLY-03A Deployment Readiness
+- ยังไม่เปิด PLY-04; เพิ่มหน้าตรวจความพร้อมและตรวจการตอบของ /api/unlock โดยไม่ส่งรหัสหรือแชท ไม่เรียกโมเดล
+- ล็อกตัวเลือก Plus/Ollama จนกว่าจะเชื่อมจริง; ไม่มีการเปลี่ยน Worker หรือฐานประวัติ
+- อัปโหลดชุด iPad Ready ที่ root ของ GitHub เท่านั้น; เก็บ ZIP v0.0.3 เต็มไว้ เมื่อทำบน PC ให้คัดลอก index.html รุ่นล่าสุดไปแทน web/index.html ด้วยก่อน deploy และรักษาโฟลเดอร์อื่น/ไฟล์ซ่อน
+- Live URL เดิมยัง v0.0.2a ตามการยืนยันล่าสุด; ไม่ deploy จากแชท

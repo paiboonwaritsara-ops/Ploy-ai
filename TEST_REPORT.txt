@@ -1,2 +1,8 @@
 v0.0.3: Node syntax and Worker mock unit test PASS: disabled config, auth, cross-origin rejection, unlock, input validation, model call and cap 20, assets. AI binding and Durable Object storage mocked; no real AI usage. Browser navigation blocked by environment; see note in final. Android not built/tested. PLY-02 partial user acceptance only. Live HTTPS v0.0.3 not deployed.
 Chromium set_content mobile harness PASS: demo send, navigation, token unlock, mock cloud reply and new room isolation; localStorage and fetch mocked, HTTPS guard overridden in harness only. No page JS errors in this run. Actual persistence and deployed HTTPS remain untested for v0.0.3.
+
+--- v0.0.3a ---
+PASS node --check embedded JavaScript.
+PASS node --test tests/worker.test.mjs (1 suite, mock Worker).
+PASS Chromium DOM harness (390x844): demo send, in-memory storage, local diagnostics, mocked 401 API response with no token/chat, disabled Plus/Ollama, room create/rename/delete, no JS errors.
+BLOCKED direct navigation HTTPS, localhost and file URLs by environment policy. Real localStorage persistence and deployed network not verified in this run. No live AI request, deployment or APK build.

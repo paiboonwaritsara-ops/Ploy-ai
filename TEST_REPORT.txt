@@ -1,5 +1,5 @@
-PLOY AI v0.0.3j | PLY-03J Render Core 0.1
-Base: v0.0.3i PC Full PATCH. Root and web identical; Android versionCode 12.
-Node preflight: 16/16 checks PASS (includes Worker mock 2/2). JS syntax PASS.
-Chromium mobile viewport 393x873: 17/17 PASS (set_content + localStorage mock after local HTTP navigation blocked). Version, ring, canvas active, mic/camera disabled, mouth demo, eye demo, demo ends, motion off/neutral, loop stopped, motion on, chat panel, mock reply, hangup, cancel ringing, no page errors, no external HTTP requests, reduced motion.
-No live AI or paid requests; no deploy, APK build, device/real TTS or persistent reload test. No measured FPS or facial realism acceptance. Canvas draws local warp from single portrait, approximate eyelid compression and lip stretch; no layered art, speech-amplitude/phoneme sync, or real Live2D.
+PLOY AI v0.0.3k | RIG-02 Facial Layers / Render Core 0.2
+Base v0.0.3j PC Full PATCH; root/web identical; Android versionCode 13.
+Node preflight: 17/17 checks PASS, including Worker mock 2/2. Embedded JS syntax PASS.
+Chromium 393x873: 24/24 PASS (set_content + localStorage mock after local HTTP navigation blocked). Version; three correctly sized cached layer canvases; each layer changes pixels only within its region; reset after each of three layers; ring; canvas active; mic/camera disabled; mouth demo; eye demo; demo ends; motion off neutral; render loop stops; motion on; chat panel; mock reply; hangup; cancel ringing; no page errors; no HTTP requests; reduced motion.
+No deploy, APK build, physical device, real AI, real voice, FPS, storage persistence or realism acceptance. Raster crop compositing (not fully separated authored Live2D assets).

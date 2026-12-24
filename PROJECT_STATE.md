@@ -63,3 +63,10 @@
 - ผู้ใช้อนุมัติเริ่ม Render Core แบบฟรี; ฐาน PC Full v0.0.3i. ใช้ภาพแม่หญิงระยะใกล้ที่สร้างล่าสุดเฉพาะหน้ารับสาย; ภาพเต็มตัวและระบบเดิมคงไว้. Canvas 2D warp เฉพาะดวงตา/ปาก (ไม่ใช่ rig แยกชั้นจริง), หรี่ตาอัตโนมัติ, ปุ่มทดสอบหน้า 2 วินาที, ขยับปากแบบจังหวะเมื่อ local Thai TTS เริ่มเล่น (ไม่ใช่ lip sync), หยุดเมื่อปิด motion/วางสาย/ซ่อนหน้า, เคารพ reduced motion. ไมค์/กล้องยังปิด.
 - Preflight 16/16, Worker mock 2/2, Chromium 17/17 ด้วย set_content/localStorage mock เพราะ local HTTP ถูกบล็อก. ไม่พบ network request ในชุดทดสอบ; ไม่ deploy, ไม่ build APK, ไม่ทดสอบเสียงจริงหรือ OPPO. ค่า API ทดสอบ 0 บาท. PLY-02/03 ยังไม่ปิด, PLY-04 ยังไม่เริ่ม.
 - Android-first, versionCode 12, iPad Ready 4 ไฟล์ root, PC Full ล่าสุด; GitHub Pages ทดสอบ UI หลัง deploy ที่ https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003j; Cloudflare ไม่อัปเดต. ต่อไปแยกชั้นใบหน้าและพัฒนา mouth shapes หลังตรวจรับ. ประเมินเทียบ Plus ก่อนจ่ายเพิ่ม.
+
+## v0.0.3k — PLY-03K / RIG-02 Facial Layers (Render Core 0.2)
+- ผู้ใช้ยืนยัน v0.0.3j ผ่านและอนุมัติเริ่มถัดไป; ไม่ได้หมายความว่า PLY-02/03 AI จริงหรือ APK ผ่าน. ใช้ PC Full v0.0.3j เป็นฐาน ไม่ย้อนรุ่น.
+- แยกภาพตาซ้าย ตาขวา ปากเป็น cached Canvas 2D 3 ชั้นจากภาพเดิมและภาพฐาน (ไม่ใช่ภาพวาดแยกชั้นที่สร้างพื้นผิวส่วนถูกบังใหม่); renderer หน้าคอลใช้ compositing/warp จากชั้นที่แยกไว้. เพิ่ม Rig Lab จาก Home และเมนูมือถือ ทดลองสไลเดอร์แต่ละชั้นและคืนค่าปกติ; ค่าทดลองไม่กระทบสายหรือประวัติ.
+- Preflight 17/17, Worker mocks 2/2, Chromium 24/24 (set_content + localStorage mock; HTTP localhost ถูกบล็อก); ตรวจพิกเซลว่าปรับแต่ละส่วนไม่เปลี่ยนพิกเซลนอกกรอบชั้นนั้น, regression call/chat/reduced motion; ไม่พบ HTTP requests ในชุดทดสอบ. ไม่ deploy, ไม่ build APK, ไม่เรียก AI จริง, ไม่ทดสอบ OPPO/FPS/เสียงจริง.
+- Android-first; versionCode 13, versionName 0.0.3k, root/web เหมือนกัน. iPad Ready 4 ไฟล์ root; PC Full เป็นฐานล่าสุด. GitHub Pages ทดสอบหลังอัปโหลดและ Build ผ่าน https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003k ; Cloudflare ยังไม่อัปเดต.
+- ถัดไป RIG-03 Mouth Shapes หลังตรวจรับ RIG-02; ยังไม่เริ่ม PLY-04, ระบบสมองและ APK ค้าง. งบ API 0 บาท; ประเมินเทียบ Plus ก่อนจ่ายเพิ่ม.

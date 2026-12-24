@@ -1,7 +1,49 @@
-PLOY AI v0.0.3l | RIG-03 Mouth Shapes / Render Core 0.3
-Base v0.0.3k PC Full; root/web identical; Android versionCode 14.
-Node preflight: 18/18 PASS including Worker mock 2/2; JS syntax PASS.
-Chromium 393x873: 37/37 PASS (set_content + localStorage mock; HTTP localhost navigation blocked).
+PLOY AI v0.0.3l1 | RIG-03A
+Base v0.0.3l PC Full. Android versionCode 15.
+PASS Node >= 20
+PASS Required paths
+PASS Root and web UI identical
+PASS UI version and backup preserved
+PASS Android version and asset sync
+PASS Worker remains disabled by default
+PASS No bundled local secret files
+PASS Embedded JS syntax
+PASS Android API allowlist and INTERNET permission
+PASS Face Call UI present
+PASS VTuber local motion and speech guard
+PASS Local call lifecycle present
+PASS Fullscreen call dialog present
+PASS Clean call controls
+PASS Render Core local rig
+PASS RIG-02 independent raster layers and lab
+PASS RIG-03 mouth presets and local sequence
+PASS RIG-03A single mouth patch and comparison
+TAP version 13
+# Subtest: guard, auth, origin, unlock, validation, model and quota
+ok 1 - guard, auth, origin, unlock, validation, model and quota
+  ---
+  duration_ms: 72.572271
+  type: 'test'
+  ...
+# Subtest: Android CORS narrow allowlist; auth remains required; preflight uses no AI
+ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no AI
+  ---
+  duration_ms: 4.877357
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 153.473938
+PASS Worker mock test
+Preflight PASS (local only; no deploy or real AI).
+
+Chromium regression:
 MODE set_content + localStorage mock
 PASS version
 PASS three raster layers
@@ -41,4 +83,6 @@ PASS no external requests
 PASS lab reduced motion
 PASS reduced motion
 TOTAL 37
-No deployment, APK build, physical device, real AI, real speech, FPS or persistence verification. Vowel poses are approximations, not speech-aligned phonemes or independently authored face layers. RIG-02 real-device reset/call/hangup pending; user authorized RIG-03.
+
+Additional pixel invariants: PASS fixed patch perimeter; PASS opaque patch; PASS no accumulation between shapes (all 7 presets).
+No deployment, APK build, physical device, live AI, real voice, FPS or persistence verification. Visual naturalness remains subject to user acceptance.

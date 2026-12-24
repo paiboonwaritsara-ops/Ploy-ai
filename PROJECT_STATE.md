@@ -80,3 +80,12 @@
 - ถัดไป RIG-04 Expression หลังตรวจรับ; PLY-02/03 สมอง AI จริง/Android APK ยังไม่ครบ, PLY-04 ยังไม่เริ่ม. ค่า API 0 บาทในการทดสอบ; ประเมินเทียบ Plus ก่อนจ่ายเพิ่ม.
 
 Commit: feat(ploy): add Thai vowel mouth shapes and animated preview (RIG-03)
+
+## v0.0.3l1 — RIG-03A Mouth Layer Fix (Render Core 0.3.1)
+- ฐาน v0.0.3l PC Full; ผู้ใช้ส่งภาพ Rig Lab รูปปาก อา/อี และหน้าคอลจริง แล้วแจ้งปากดูซ้อนและอนุมัติแก้ก่อน RIG-04. RIG-03 ยังรอตรวจรับความเป็นธรรมชาติและรูปปากอื่น ๆ; RIG-02 รายการค้างยังไม่ถือว่าผ่านทั้งหมด.
+- ยกเลิกวิธีวาดช่องปากทับปากที่บิดแล้ว; ใช้ inverse raster sampling แยกเหนือ/ใต้แนวริมฝีปากจริง สร้างสีช่องปากเฉพาะช่องว่าง แล้วแทนพิกเซลกรอบปากทึบหนึ่งครั้ง; ขอบกรอบคงเดิม, ปรับความกว้าง/สี/การอ้าให้เบาลง; สไลเดอร์และหน้าคอลใช้ renderer เดียวกัน. เพิ่มภาพต้นฉบับเทียบรูปปากปัจจุบันใน Rig Lab. ไม่เปลี่ยนภาพตัวละคร ดวงตา การโทร ประวัติ Worker สิทธิ์หรือโควตา.
+- Preflight 19/19 รวม Worker mocks 2/2. Chromium 37/37 regression + 3/3 invariant checks (กรอบคงเดิม, ทึบ, ไม่สะสมจากรูปปากก่อนหน้า). ใช้ set_content + localStorage mock หลัง local HTTP navigation ถูกบล็อก. ไม่พบ HTTP requests ใน regression. ไม่ได้ deploy, build APK, เรียก AI จริง, ทดสอบ OPPO/FPS/เสียงจริง. รูปปากยังเป็น raster deformation + ช่องปากวาดจำลอง ไม่ใช่ lip sync หรือ Live2D; ต้องตรวจความเป็นธรรมชาติจริง.
+- Android-first; versionCode 15 / versionName 0.0.3l1; root/web ตรงกัน. iPad Ready 4 ไฟล์ root. GitHub Pages หลัง build: https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003l1 ; Cloudflare ยังไม่อัปเดต.
+- ถัดไป RIG-04 Expression หลังตรวจรับแก้ปาก. PLY-02/03 สมอง AI จริง/APK ยังไม่ครบ, PLY-04 ยังไม่เริ่ม. ค่า API ในชุดทดสอบ 0 บาท.
+
+Commit: fix(ploy): replace overlapping mouth layers with seam-based rendering (RIG-03A)

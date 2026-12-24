@@ -1,8 +1,6 @@
-PLOY AI v0.0.3l | PLY-03L / RIG-03 Mouth Shapes
-แตก ZIP และอัปโหลดทั้ง 4 ไฟล์ที่ root GitHub เดิม
-Commit: feat(ploy): add Thai vowel mouth shapes and animated preview (RIG-03)
-เปิด https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003l เมื่อ GitHub Pages build ผ่าน
-หน้าแรก > ทดลอง Rig Lab > รูปทรงปาก > ปกติ / ปิดปาก / อา / อี / อู / เอ / โอ > ทดลองพูด (ภาพ) > หยุด > คืนใบหน้าปกติ
-โทรหาแม่หญิง > ทดสอบขยับใบหน้า > วางสาย
-รูปปากจำลองจากภาพเดิม ไม่ใช่ Lip Sync จริงหรือ Live2D; ไม่เปิดไมค์/กล้อง; Cloudflare ยังไม่อัปเดต
-เก็บ PC Full PATCH ไว้สำหรับ PC; ห้ามเก็บ token หรือประวัติส่วนตัวใน GitHub
+PLOY AI v0.0.3l1 | RIG-03A Mouth Layer Fix
+แตก ZIP แล้วอัปโหลดทั้ง 4 ไฟล์ที่ root ของ GitHub เดิม
+Commit: fix(ploy): replace overlapping mouth layers with seam-based rendering (RIG-03A)
+ทดสอบเมื่อ GitHub Pages Build ผ่าน https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003l1
+หน้าแรก > Rig Lab > ลองปาก อา อี อู เอ โอ ปิดปาก ปกติ > เปรียบเทียบต้นฉบับกับรูปปากปัจจุบัน > ทดลองพูด > หยุด/คืนค่า > โทรและวางสาย
+Cloudflare ยังไม่อัปเดต. ชุดนี้ไม่ใช่ APK และไม่เชื่อม AI จริง. เก็บ PC Full ไว้. ห้ามเก็บ token/ประวัติส่วนตัวใน GitHub.

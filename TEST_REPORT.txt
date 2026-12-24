@@ -1,5 +1,5 @@
-PLOY AI v0.0.3n | RIG-05
-Base v0.0.3m PC Full. Android versionCode 17.
+PLOY AI v0.0.3n1 | RIG-05A
+Base v0.0.3n PC Full. Android versionCode 18.
 PASS Node >= 20
 PASS Required paths
 PASS Root and web UI identical
@@ -20,17 +20,18 @@ PASS RIG-03 mouth presets and local sequence
 PASS RIG-03A single mouth patch and comparison
 PASS RIG-04 expression presets and single mouth compositor
 PASS RIG-05 bounded head warp and local nod lifecycle
+PASS RIG-05A rigid facial core
 TAP version 13
 # Subtest: guard, auth, origin, unlock, validation, model and quota
 ok 1 - guard, auth, origin, unlock, validation, model and quota
   ---
-  duration_ms: 49.41981
+  duration_ms: 53.577992
   type: 'test'
   ...
 # Subtest: Android CORS narrow allowlist; auth remains required; preflight uses no AI
 ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no AI
   ---
-  duration_ms: 3.768683
+  duration_ms: 4.372912
   type: 'test'
   ...
 1..2
@@ -41,11 +42,12 @@ ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no A
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 118.126916
+# duration_ms 131.269785
 PASS Worker mock test
 Preflight PASS (local only; no deploy or real AI).
 
-New head Chromium tests (final):
+Head Chromium tests:
+PASS rigid face core and pair distances
 PASS bounded #headRoll -100
 PASS bounded #headRoll 100
 PASS bounded #headYaw -100
@@ -67,9 +69,9 @@ PASS reduced lab
 PASS reduced call
 PASS no page errors
 PASS no network
-TOTAL 21
+TOTAL 22
 
-Existing regression run before final close-up preview tweak (49 PASS; execution timeout; not a full pass):
+Regression Chromium tests:
 MODE set_content + localStorage mock
 PASS version
 PASS three raster layers
@@ -120,5 +122,7 @@ PASS cancel ringing
 PASS no page errors
 PASS no external requests
 PASS lab reduced motion
+PASS reduced motion
+TOTAL 50
 
-No deployment, physical device, APK build, live AI, actual voice, FPS, or real persistence verification.
+No deployment, physical device, APK build, live AI, actual voice, FPS, camera, or real persistence verification.

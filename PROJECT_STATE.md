@@ -108,3 +108,11 @@ Commit: feat(ploy): add six facial expressions with single-mouth compositing (RI
 - Next RIG-06 hair motion after acceptance. No PLY-04 yet.
 
 Commit: feat(ploy): add bounded 2D head motion and nod preview (RIG-05)
+
+## v0.0.3n1 — RIG-05A Head Stabilizer (Render Core 0.5.1)
+- Base v0.0.3n PC Full. User reports head nod looks stretched; RIG-05 not yet accepted visually. Replace scaling of central face with rigid 2D roll/translation (roll ~3.7 degrees, translations up to 5 px); feathered peripheral transition still deforms raster. Not a true head nod or 3D rotation. Preserve mouth, eyes, expressions, call lifecycle, reduced motion.
+- Preflight 22/22 including Worker mock 2/2; Chromium head tests 22/22 and regression 50/50 using set_content/localStorage mock. No network in browser tests. No deployment, APK build, physical device/FPS, live AI/voice, or real persistence verification.
+- Android versionCode 18, versionName 0.0.3n1; root/web identical. iPad Ready four root files; PC Full source. GitHub Pages test after build: https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003n1 ; Cloudflare unchanged. No additional API spend in testing. PLY-02/03 remain incomplete; PLY-04 not started.
+- Revised user goal: Android-first AI VTuber tutor, watching PC work and giving Thai guidance. User accepts rear phone camera pointed at PC as an alternative to cross-device screen sharing. Proposed sequence: camera permission and local preview, explicit frame capture, secure vision-capable AI request with consent and quotas, Thai voice guidance, then optional continuous analysis after cost comparison with Plus and user approval. Rear camera is not implemented in this patch; no camera permission or upload added. Screen share remains optional later. Pause RIG-06 pending stable head rig and evaluation of true layered mesh. No paid service without approval.
+
+Commit: fix(ploy): stabilize facial proportions during head motion (RIG-05A)

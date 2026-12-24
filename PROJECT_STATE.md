@@ -70,3 +70,13 @@
 - Preflight 17/17, Worker mocks 2/2, Chromium 24/24 (set_content + localStorage mock; HTTP localhost ถูกบล็อก); ตรวจพิกเซลว่าปรับแต่ละส่วนไม่เปลี่ยนพิกเซลนอกกรอบชั้นนั้น, regression call/chat/reduced motion; ไม่พบ HTTP requests ในชุดทดสอบ. ไม่ deploy, ไม่ build APK, ไม่เรียก AI จริง, ไม่ทดสอบ OPPO/FPS/เสียงจริง.
 - Android-first; versionCode 13, versionName 0.0.3k, root/web เหมือนกัน. iPad Ready 4 ไฟล์ root; PC Full เป็นฐานล่าสุด. GitHub Pages ทดสอบหลังอัปโหลดและ Build ผ่าน https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003k ; Cloudflare ยังไม่อัปเดต.
 - ถัดไป RIG-03 Mouth Shapes หลังตรวจรับ RIG-02; ยังไม่เริ่ม PLY-04, ระบบสมองและ APK ค้าง. งบ API 0 บาท; ประเมินเทียบ Plus ก่อนจ่ายเพิ่ม.
+
+
+## v0.0.3l — PLY-03L / RIG-03 Mouth Shapes (Render Core 0.3)
+- ฐาน PC Full v0.0.3k; ผู้ใช้ส่งภาพ Rig Lab บน iPad ยืนยันหน้าทดลองและค่าปรับตาซ้าย/ขวา 60%, ปาก 50% และอนุมัติเดินหน้า RIG-03; ยังไม่ถือว่าตรวจรับ RIG-02 ครบ (คืนค่า/โทร/วางสายรอยืนยันบนอุปกรณ์จริง).
+- เพิ่มรูปปาก 7 แบบ ปกติ, ปิดปาก, อา, อี, อู, เอ, โอ ด้วยการ remap พิกเซลแนวนอน/แนวตั้งและวาดช่องปากแบบ stylized เฉพาะกรอบปากเดิม. เลือกทีละแบบใน Rig Lab; สลับรูปปากต่อเนื่อง 2.52 วินาทีด้วย easing; ปุ่มหยุด/รีเซ็ต/ออกจากหน้าและ reduced motion; หน้าคอลใช้ชุดรูปปากเดียวกันในโหมดทดสอบและขณะเสียง local TTS เล่น (รูปปากวนจำลอง ไม่ตรงพยางค์จริง). รักษาสไลเดอร์เดิม, ดวงตา, ระบบโทร, แชท, backup, Worker และสิทธิ์เดิม. ไม่มีไมค์/กล้องหรือบริการเสียเงินเพิ่ม.
+- Preflight 18/18 รวม Worker mock 2/2; Chromium 37/37 (set_content + localStorage mock เนื่องจาก HTTP localhost ถูกบล็อก); รูปปากทุกแบบมีผลพิกเซลแตกต่างกันโดยไม่เปลี่ยนบริเวณนอกปาก, regression ตา/โทร/แชท, หยุดเมื่อออกจาก Lab, reduced motion, ไม่พบ HTTP requests ในชุดทดสอบ. ไม่ได้ deploy, build APK, ทดสอบ OPPO จริง, FPS, เสียงจริงหรือความเป็นธรรมชาติของรูปปาก.
+- Android-first, versionCode 14, versionName 0.0.3l, root/web เหมือนกัน. iPad Ready 4 ไฟล์ root; PC Full เป็นฐานล่าสุด. ทดสอบ GitHub Pages หลัง build: https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003l ; Cloudflare ยังไม่ต้องอัปเดต.
+- ถัดไป RIG-04 Expression หลังตรวจรับ; PLY-02/03 สมอง AI จริง/Android APK ยังไม่ครบ, PLY-04 ยังไม่เริ่ม. ค่า API 0 บาทในการทดสอบ; ประเมินเทียบ Plus ก่อนจ่ายเพิ่ม.
+
+Commit: feat(ploy): add Thai vowel mouth shapes and animated preview (RIG-03)

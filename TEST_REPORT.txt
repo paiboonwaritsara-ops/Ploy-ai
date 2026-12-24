@@ -1,5 +1,44 @@
-PLOY AI v0.0.3k | RIG-02 Facial Layers / Render Core 0.2
-Base v0.0.3j PC Full PATCH; root/web identical; Android versionCode 13.
-Node preflight: 17/17 checks PASS, including Worker mock 2/2. Embedded JS syntax PASS.
-Chromium 393x873: 24/24 PASS (set_content + localStorage mock after local HTTP navigation blocked). Version; three correctly sized cached layer canvases; each layer changes pixels only within its region; reset after each of three layers; ring; canvas active; mic/camera disabled; mouth demo; eye demo; demo ends; motion off neutral; render loop stops; motion on; chat panel; mock reply; hangup; cancel ringing; no page errors; no HTTP requests; reduced motion.
-No deploy, APK build, physical device, real AI, real voice, FPS, storage persistence or realism acceptance. Raster crop compositing (not fully separated authored Live2D assets).
+PLOY AI v0.0.3l | RIG-03 Mouth Shapes / Render Core 0.3
+Base v0.0.3k PC Full; root/web identical; Android versionCode 14.
+Node preflight: 18/18 PASS including Worker mock 2/2; JS syntax PASS.
+Chromium 393x873: 37/37 PASS (set_content + localStorage mock; HTTP localhost navigation blocked).
+MODE set_content + localStorage mock
+PASS version
+PASS three raster layers
+PASS independent #rigLeft
+PASS reset #rigLeft
+PASS independent #rigRight
+PASS reset #rigRight
+PASS independent #rigMouthInput
+PASS reset #rigMouthInput
+PASS shape neutral
+PASS shape closed
+PASS shape aa
+PASS shape ii
+PASS shape uu
+PASS shape ee
+PASS shape oo
+PASS distinct shapes
+PASS sequence changes shapes
+PASS stop neutral
+PASS sequence completes
+PASS leave stops sequence
+PASS ring
+PASS canvas active
+PASS mic camera remain disabled
+PASS mouth demo
+PASS eye demo
+PASS demo ends
+PASS motion off neutral
+PASS loop stopped
+PASS motion on
+PASS chat panel opens
+PASS chat reply
+PASS hangup
+PASS cancel ringing
+PASS no page errors
+PASS no external requests
+PASS lab reduced motion
+PASS reduced motion
+TOTAL 37
+No deployment, APK build, physical device, real AI, real speech, FPS or persistence verification. Vowel poses are approximations, not speech-aligned phonemes or independently authored face layers. RIG-02 real-device reset/call/hangup pending; user authorized RIG-03.

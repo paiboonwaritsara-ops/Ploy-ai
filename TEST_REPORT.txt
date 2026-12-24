@@ -1,52 +1,15 @@
-PLOY AI v0.0.3g — PLY-03G Live Call Preview
-Base v0.0.3f PC Full. Worker, wrangler config and storage key unchanged. Android versionCode 9.
-Chromium 393x873 set_content, localStorage mocked. Optional audio not tested. Initial test harness wait_for_function was rejected by CSP; changed test to timed DOM assertion without relaxing CSP.
-PASS initialization
-PASS dial from home and ringing overlay
-PASS cancel before answer and timer cleanup
-PASS auto answer and scripted label
-PASS elapsed timer
-PASS existing chat while active
-PASS hangup
-PASS navigation ends call and preserves chat
-PASS background cancels call
-PASS no JS errors or network requests
-
-Not tested: actual ringtone/TTS, reload storage, real HTTPS, APK, real AI. No AI API called.
-
-PASS Node >= 20
-PASS Required paths
-PASS Root and web UI identical
-PASS UI version and backup preserved
-PASS Android version and asset sync
-PASS Worker remains disabled by default
-PASS No bundled local secret files
-PASS Embedded JS syntax
-PASS Android API allowlist and INTERNET permission
-PASS Face Call UI present
-PASS VTuber local motion and speech guard
-PASS Local call lifecycle present
-TAP version 13
-# Subtest: guard, auth, origin, unlock, validation, model and quota
-ok 1 - guard, auth, origin, unlock, validation, model and quota
-  ---
-  duration_ms: 77.02519
-  type: 'test'
-  ...
-# Subtest: Android CORS narrow allowlist; auth remains required; preflight uses no AI
-ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no AI
-  ---
-  duration_ms: 6.130176
-  type: 'test'
-  ...
-1..2
-# tests 2
-# suites 0
-# pass 2
-# fail 0
-# cancelled 0
-# skipped 0
-# todo 0
-# duration_ms 164.058444
-PASS Worker mock test
-Preflight PASS (local only; no deploy or real AI).
+PLOY AI v0.0.3h | PLY-03H
+Preflight: 14/14 PASS including Worker mock tests 2/2.
+Chromium UI via set_content with in-memory localStorage; 393x873 and 1280x800: 11/11 PASS.
+1 Exclusive full-screen ringing dialog, no chat input
+2 Answered portrait and existing chat controls
+3 Send simulated chat inside call
+4 Call timer
+5 Motion toggle
+6 Hang up, return home, clear timers and audio handle
+7 Cancel before auto answer
+8 Escape returns to Face Call
+9 Pagehide ends call
+10 No page errors or network requests in this test
+11 Desktop modal and hangup
+Limitations: no physical device, real storage reload, real TTS, HTTPS deployment, APK build or live AI tested. No paid API invoked.

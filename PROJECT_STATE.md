@@ -46,3 +46,9 @@
 - ผู้ใช้ขอประเมินค่าใช้จ่ายเทียบ ChatGPT Plus ก่อนอนุมัติการจ่ายเพิ่มทุกครั้ง. Plus แบ่งสิทธิ์ได้เฉพาะแอปที่เข้าเงื่อนไข ไม่ถือว่า PLOY AI เชื่อมแล้ว; API billing แยก.
 - ตรวจ preflight 13/13 (รวม Worker mock 2/2), Chromium UI 10/10 ด้วย set_content/storage mock; ไม่พบ network request ในชุดทดสอบ. ยังไม่ทดสอบเสียงจริง, APK, HTTPS รุ่นใหม่หรือ AI จริง. ไม่ deploy. PLY-02/03 ยังไม่ปิด; PLY-07 เสียงเต็มระบบยังไม่เริ่ม.
 - GitHub Pages สำหรับ UI: https://paiboonwaritsara-ops.github.io/Ploy-ai/ (ต้องอัปโหลดก่อน); Cloudflare ยังไม่อัปเดต. Android-first; PC Full รุ่นนี้เป็นฐานล่าสุด, versionCode 9.
+
+## v0.0.3h — PLY-03H Fullscreen Call
+- ฐาน v0.0.3g PC Full; ผู้ใช้ขอซ่อน UI หลักขณะโทร ให้แสดงหน้ารอสายแยกเต็มพื้นที่เว็บ/แอป แล้วรับสายอัตโนมัติจำลองหลัง 1.7 วินาที แสดงใบหน้าใกล้ขึ้นและปุ่มวางสาย พร้อมข้อความและปุ่มเสียง/ขยับภาพเดิม. ใช้ modal dialog; วางสาย/ยกเลิก/Escape/ออกจากหน้าแล้วคืนหน้าก่อนโทร หยุดเสียงและตัวจับเวลา. แถบของเบราว์เซอร์หรือระบบอาจยังปรากฏ.
+- Android-first; versionCode 10; root/web ตรงกัน; Worker, quota, storage keys, permissions เดิม. ไม่เปิดไมค์/กล้องหรือ AI อัตโนมัติ. ค่า API เพิ่ม 0 บาทในการทดสอบ; ประเมินเทียบ Plus ก่อนอนุมัติค่าใช้จ่าย.
+- Preflight 14/14 (Worker mock 2/2); Chromium 11/11 ผ่านด้วย set_content และ localStorage จำลอง ที่ 393x873 และ desktop 1280x800; ไม่มี network request หรือ pageerror ในชุดทดสอบ. ยังไม่ได้ deploy, APK build, เสียงจริง, การเชื่อม AI หรือทดสอบมือถือจริง. PLY-02/03 ยังไม่ปิด; PLY-04 ยังไม่เริ่ม.
+- iPad Ready 4 ไฟล์ root; PC Full เป็นฐานล่าสุด. GitHub Pages https://paiboonwaritsara-ops.github.io/Ploy-ai/ หลังอัปโหลดและ build ผ่าน. Cloudflare ยังเป็นรุ่นเดิมตามหลักฐานล่าสุด.

@@ -1,8 +1,8 @@
-PLOY AI v0.0.3g | PLY-03G Live Call Preview
-แตก ZIP แล้วอัปโหลดทั้ง 4 ไฟล์ที่ root GitHub Ploy-ai เดิม
-Commit: feat(ploy): add local outgoing call and hangup preview (PLY-03G)
-เมื่อ GitHub Pages build ผ่าน เปิด https://paiboonwaritsara-ops.github.io/Ploy-ai/
-ตรวจ v0.0.3g > โทรหาแม่หญิงพลอย > กำลังเรียกสาย > รับสายจำลอง > วางสาย
-หากต้องการเสียง ให้เข้า Face Call ก่อน แล้วติ๊กเสียงรอสายและคำทักทายก่อนกดโทรออก; เสียงไทยต้องมี localService ในเครื่องและขึ้นอยู่กับข้อจำกัด browser
-ไม่มีไมค์/กล้อง/เสียง AI จริง; ไม่มีการเรียก AI จากขั้นตอนโทร รับสาย วางสาย; การส่งข้อความเองใช้โหมดเดิม
-Cloudflare ยังไม่ต้องอัปเดต เก็บ PC Full PATCH ไว้สำหรับ build/deploy
+PLOY AI v0.0.3h | PLY-03H Fullscreen Call
+แตก ZIP และอัปโหลดทั้ง 4 ไฟล์ที่ root GitHub เดิม
+Commit: feat(ploy): add dedicated fullscreen call experience (PLY-03H)
+เปิด https://paiboonwaritsara-ops.github.io/Ploy-ai/ เมื่อ GitHub Pages build ผ่าน
+หน้าแรก > โทรหาแม่หญิงพลอย > หน้ารอสายเต็มจอ > รับสายอัตโนมัติจำลอง > วางสายกลับหน้าก่อนโทร
+หากต้องการเสียง ให้ตั้งค่าเสียงรอสายใน Face Call ก่อนโทร; เสียงไทยขึ้นกับอุปกรณ์
+ไม่เปิดไมค์/กล้อง ไม่เรียก AI จากการโทรเอง; การส่งข้อความใช้โหมดเดิมตามการตั้งค่า
+ยังไม่อัปเดต Cloudflare; เก็บ PC Full PATCH ไว้

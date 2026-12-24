@@ -1,15 +1,23 @@
-v0.0.3p VIS-02 | Local tests
-Base v0.0.3o PC Full. Root/web identical. Android versionCode 20; no new permissions. Worker unchanged.
-Preflight 24/24 (Worker mock 2/2); Chromium mock 18/18, 393x873, set_content, synthetic canvas stream, mock localStorage and secure context. Initial test harness string predicate hit CSP; reran with function predicate, all 18 passed. No outbound requests or JS errors. No real camera/device/deployment/APK/AI or full rig regression tests. API calls 0.
+v0.0.3q | VIS-03A
+Preflight 25/25 PASS; Worker mock 3/3 PASS; Chromium synthetic camera/UI 25/25 PASS.
+No real AI or external network in UI tests; actual cloud vision, Android camera and APK, full graphics regression not tested.
+
 PASS secure-context mock
 PASS no camera at launch
 PASS no automatic camera on call
 PASS rear requested, no audio
 PASS live local fake stream
 PASS preview and avatar visible
+PASS smart default on
+PASS distance detects RGB change
+PASS Eco stops timer
+PASS Smart resumes timer
 PASS capture freezes actual synthetic frame
 PASS frozen view with avatar
 PASS capture leaves live track active
+PASS question panel visible
+PASS unconnected origin does not upload
+PASS question panel closes
 PASS retake clears frame and resumes video
 PASS discard removes captured frame
 PASS second capture works

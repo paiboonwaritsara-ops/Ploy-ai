@@ -1,6 +1,6 @@
-PLOY AI v0.0.3p | VIS-02 Frame Capture
-แตก ZIP แล้วอัปโหลดทั้ง 4 ไฟล์ที่ root GitHub เดิม
-Commit: feat(ploy): add private in-call frame capture and review (VIS-02)
-หลัง Build ผ่าน เปิด https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003p
-โทร > เปิดกล้องหลัง > จับภาพ > ตรวจภาพ > ถ่ายใหม่/ลบภาพ > วางสาย
-ภาพอยู่ใน RAM เท่านั้น กล้องยังเปิดขณะดูภาพนิ่ง ปิดกล้องหรือวางสายแล้วล้างภาพ ไม่มีการส่ง AI หรือบันทึกไฟล์. Cloudflare ยังไม่ต้องอัปเดต. เก็บ PC Full ไว้สำหรับ build/deploy.
+PLOY AI v0.0.3q | VIS-03A Smart Live Vision
+แตก ZIP แล้วอัปโหลด 4 ไฟล์ทั้งหมดเข้า GitHub เดิม
+Commit: feat(ploy): add smart local vision and guarded image question endpoint (VIS-03A)
+https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003q
+โทร > กล้องหลัง > Smart/Eco > จับภาพ > ถามจากภาพ > ยืนยัน (GitHub Pages ไม่ส่งภาพจริง) > ปิด/วางสาย
+Smart ตรวจความเปลี่ยนแปลงระดับพิกเซลในเครื่อง ไม่วิเคราะห์ความหมาย ไม่ส่งอัตโนมัติ. Cloudflare ยังไม่ต้องอัปเดต. เก็บชุด PC Full ไว้.

@@ -1,5 +1,5 @@
-PLOY AI v0.0.3l1 | RIG-03A
-Base v0.0.3l PC Full. Android versionCode 15.
+PLOY AI v0.0.3m | RIG-04
+Base v0.0.3l1 PC Full. Android versionCode 16.
 PASS Node >= 20
 PASS Required paths
 PASS Root and web UI identical
@@ -18,17 +18,18 @@ PASS Render Core local rig
 PASS RIG-02 independent raster layers and lab
 PASS RIG-03 mouth presets and local sequence
 PASS RIG-03A single mouth patch and comparison
+PASS RIG-04 expression presets and single mouth compositor
 TAP version 13
 # Subtest: guard, auth, origin, unlock, validation, model and quota
 ok 1 - guard, auth, origin, unlock, validation, model and quota
   ---
-  duration_ms: 72.572271
+  duration_ms: 54.487269
   type: 'test'
   ...
 # Subtest: Android CORS narrow allowlist; auth remains required; preflight uses no AI
 ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no AI
   ---
-  duration_ms: 4.877357
+  duration_ms: 4.053053
   type: 'test'
   ...
 1..2
@@ -39,11 +40,11 @@ ok 2 - Android CORS narrow allowlist; auth remains required; preflight uses no A
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 153.473938
+# duration_ms 134.224245
 PASS Worker mock test
 Preflight PASS (local only; no deploy or real AI).
 
-Chromium regression:
+Chromium UI tests:
 MODE set_content + localStorage mock
 PASS version
 PASS three raster layers
@@ -61,6 +62,16 @@ PASS shape uu
 PASS shape ee
 PASS shape oo
 PASS distinct shapes
+PASS expression neutral
+PASS expression smile
+PASS expression laugh
+PASS expression think
+PASS expression surprise
+PASS expression relax
+PASS six distinct expressions
+PASS mouth and expression combine
+PASS strength zero
+PASS expression reset
 PASS sequence changes shapes
 PASS stop neutral
 PASS sequence completes
@@ -68,11 +79,14 @@ PASS leave stops sequence
 PASS ring
 PASS canvas active
 PASS mic camera remain disabled
+PASS call expression smile
+PASS call expression laugh
 PASS mouth demo
 PASS eye demo
 PASS demo ends
 PASS motion off neutral
 PASS loop stopped
+PASS call expression reset on motion off
 PASS motion on
 PASS chat panel opens
 PASS chat reply
@@ -82,7 +96,6 @@ PASS no page errors
 PASS no external requests
 PASS lab reduced motion
 PASS reduced motion
-TOTAL 37
+TOTAL 50
 
-Additional pixel invariants: PASS fixed patch perimeter; PASS opaque patch; PASS no accumulation between shapes (all 7 presets).
-No deployment, APK build, physical device, live AI, real voice, FPS or persistence verification. Visual naturalness remains subject to user acceptance.
+No deployment, physical device, APK build, live AI, real voice, FPS or real persistence verification. Expression naturalness subject to user acceptance.

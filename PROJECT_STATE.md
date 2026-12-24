@@ -89,3 +89,12 @@ Commit: feat(ploy): add Thai vowel mouth shapes and animated preview (RIG-03)
 - ถัดไป RIG-04 Expression หลังตรวจรับแก้ปาก. PLY-02/03 สมอง AI จริง/APK ยังไม่ครบ, PLY-04 ยังไม่เริ่ม. ค่า API ในชุดทดสอบ 0 บาท.
 
 Commit: fix(ploy): replace overlapping mouth layers with seam-based rendering (RIG-03A)
+
+## v0.0.3m — RIG-04 Facial Expression (PLOY Render Core 0.4)
+- ฐาน v0.0.3l1 PC Full; ผู้ใช้ยืนยันแพตช์แก้ปากซ้อนผ่านและอนุมัติ RIG-04. RIG-01 ผ่าน, RIG-02 ตรวจบางส่วน, RIG-03A ผ่านตามผู้ใช้; ไม่สรุปว่าตรวจ RIG-02/03 ทุกรายการหรือ PLY-02/03 AI จริงครบแล้ว.
+- เพิ่ม 6 สีหน้าจำลอง ปกติ ยิ้ม หัวเราะ ครุ่นคิด ประหลาดใจ ผ่อนคลาย ด้วยการปรับคิ้ว/ตาและมุมปากในพื้นที่จำกัด; 240 ms easing; ปรับความเข้มใน Rig Lab; ปุ่มสีหน้าในหน้าคอลวน 6 แบบ; รีเซ็ตเมื่อปิด motion/วางสาย; เคารพ reduced motion. รูปปากที่เลือก/พูดจำลองยังเป็นตัวกำหนดช่องปาก; สีหน้าปรับมุมและความกว้างแบบจำกัดใน compositor เดิมเพียงครั้งเดียว ไม่วาดปากซ้อน. ไม่ใช่การวิเคราะห์อารมณ์ AI หรือเสียงหัวเราะจริง.
+- Preflight 20/20 รวม Worker mock 2/2; Chromium 50/50 (393x873, set_content + localStorage mock; HTTP localhost ถูกบล็อก); ทดสอบกราฟิก 6 สีหน้า distinct และคงพิกเซลนอกพื้นที่ใบหน้าที่อนุญาต, การรวมรูปปาก, reset, call, reduced motion และ regression; ไม่พบ HTTP requests/page errors ในชุดทดสอบ. ไม่ได้ deploy, build APK, เรียก AI, วัด FPS หรือทดสอบ OPPO จริง; ความเป็นธรรมชาติรอผู้ใช้ตรวจรับ.
+- Android-first, versionCode 16 / versionName 0.0.3m; root/web เหมือนกัน. iPad Ready 4 ไฟล์ root; PC Full เป็นฐานล่าสุด. GitHub Pages ทดสอบหลัง build: https://paiboonwaritsara-ops.github.io/Ploy-ai/?v=003m ; Cloudflare ยังไม่อัปเดต. ค่า API ทดสอบ 0 บาท; ประเมินเทียบ Plus ก่อนอนุมัติค่าใช้จ่าย.
+- ถัดไป RIG-05 Head Motion หลังตรวจรับ RIG-04. PLY-02/03 สมอง AI จริง/APK ยังไม่ครบ, PLY-04 ยังไม่เริ่ม.
+
+Commit: feat(ploy): add six facial expressions with single-mouth compositing (RIG-04)

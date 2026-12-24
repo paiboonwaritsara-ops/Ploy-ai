@@ -40,3 +40,9 @@
 - เพิ่ม CSS idle motion ภาพเดิม, สวิตช์หยุดภาพ, reduced motion, ปุ่มคำทักทายก่อนนอนที่เตรียมไว้ (ไม่ใช่ AI ไม่บันทึกแชท), อ่านข้อความด้วยเสียงไทยในเครื่องเมื่อ browser รายงาน localService=true เท่านั้น. ยังไม่ใช่ rig/Live2D/กะพริบตา/lip sync; ไมค์และกล้องปิด.
 - ตรวจ preflight 12/12, Worker mock 2/2, Chromium set_content 10/10 พร้อม storage จำลอง, voice mock 2/2. ยังไม่ทดสอบเสียงจริง, HTTPS รุ่นใหม่, reload จริง หรือ APK. ไม่ deploy ไม่เรียกโมเดล. PLY-03 และ PLY-02 ส่วนเหลือยังไม่ผ่าน; PLY-04 ยังไม่เริ่ม.
 - iPad Ready 4 ไฟล์ root, PC Full รุ่น 0.0.3f เป็นฐานล่าสุด. Android-first.
+
+## v0.0.3g — PLY-03G Live Call Preview
+- ต่อจาก v0.0.3f PC Full; เพิ่มปุ่มโทรออกจาก Home และ Face Call, หน้ารอสาย 1.7 วินาที, รับสายอัตโนมัติจำลอง, คำทักทายที่เตรียมไว้, จับเวลาสาย, ยกเลิก/วางสาย; ออกจากหน้า/ซ่อนหน้าต่างแล้วหยุดสายและเสียง. เสียงรอสายจาก oscillator และเสียงรับสาย local Thai TTS เป็นตัวเลือกปิดไว้ก่อน. ไม่เปิดไมค์ กล้อง หรือบริการเสียเงิน. การส่งแชทเองยังใช้โหมดเดิมตามการตั้งค่า.
+- ผู้ใช้ขอประเมินค่าใช้จ่ายเทียบ ChatGPT Plus ก่อนอนุมัติการจ่ายเพิ่มทุกครั้ง. Plus แบ่งสิทธิ์ได้เฉพาะแอปที่เข้าเงื่อนไข ไม่ถือว่า PLOY AI เชื่อมแล้ว; API billing แยก.
+- ตรวจ preflight 13/13 (รวม Worker mock 2/2), Chromium UI 10/10 ด้วย set_content/storage mock; ไม่พบ network request ในชุดทดสอบ. ยังไม่ทดสอบเสียงจริง, APK, HTTPS รุ่นใหม่หรือ AI จริง. ไม่ deploy. PLY-02/03 ยังไม่ปิด; PLY-07 เสียงเต็มระบบยังไม่เริ่ม.
+- GitHub Pages สำหรับ UI: https://paiboonwaritsara-ops.github.io/Ploy-ai/ (ต้องอัปโหลดก่อน); Cloudflare ยังไม่อัปเดต. Android-first; PC Full รุ่นนี้เป็นฐานล่าสุด, versionCode 9.

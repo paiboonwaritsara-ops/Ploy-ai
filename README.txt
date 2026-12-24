@@ -1,3 +1,6 @@
+PLOY AI v0.0.3 | PLY-03 Free AI Brain
+อ่าน DEPLOY_PLY03.txt ก่อน: การ deploy รุ่นนี้ต้องใช้ Wrangler ไม่ใช่ static upload. APK ยังคงออฟไลน์. ด้านล่างเป็นคู่มือ v0.0.2a สำหรับ Android และข้อจำกัดเดิมเท่านั้น.
+
 PLOY AI v0.0.2a | PLY-02 Chat Recovery & Android UI
 ฐาน: v0.0.2 (ใช้ localStorage keys เดิม)
 โหมด: จำลอง ไม่เชื่อม AI ไม่ขอสิทธิ์อินเทอร์เน็ต/กล้อง/ไมค์บน Android

@@ -1,0 +1,14 @@
+PLOY AI v0.0.3 | PLY-03 Free AI Brain
+สำคัญ: อย่าอัปโหลด ZIP ทั้งชุดผ่าน Upload static files เพราะ Worker API และ Durable Object ต้อง deploy ด้วย Wrangler. ใช้ Worker เดิม ploy-ai เพื่อรักษา origin และประวัติเดิม. ยังไม่เปลี่ยนแอปที่ออนไลน์จนกว่าคุณ deploy.
+1. Cloudflare ตรวจ Workers plan ต้อง Free เท่านั้น และไม่ใช้ AI Gateway prepaid credits. ห้ามอัปเกรด. หากเป็น Paid ให้หยุดไว้ก่อน. โควตา AI ของบัญชีร่วมกับโปรเจกต์อื่น. ตัวจำกัด 20 requests/UTC day เป็นเพดานของแอป ไม่ใช่การรับรองยอดเงินของบัญชี.
+2. บน PC ติดตั้ง Node.js LTS (https://nodejs.org/) แล้วเปิด terminal ในโฟลเดอร์ PATCH ที่แตกแล้ว (มี wrangler.jsonc). รัน:
+   npx wrangler login
+   npx wrangler deploy
+   npx wrangler secret put PLOY_ACCESS_TOKEN
+   ตั้งรหัสสุ่มยาว 32 ตัวขึ้นไป (ใช้ password manager) เก็บไว้เอง ไม่ส่งแชทหรือ GitHub. โค้ดตรวจขั้นต่ำ 24 ตัว.
+3. เมื่อยืนยันบัญชีเป็น Free แล้ว จึงแก้ FREE_PLAN_CONFIRMED ใน wrangler.jsonc จาก no เป็น yes แล้วรัน npx wrangler deploy อีกครั้ง. หากต้องการหยุด ให้กลับเป็น no แล้ว deploy. Secret เดิมยังอยู่เมื่อ redeploy ตามเอกสาร Wrangler. ไม่เปิด AI โดยอัตโนมัติจาก client.
+4. เปิด https://ploy-ai.paiboonwaritsara.workers.dev/ ใน Chrome รีเฟรช ตรวจ footer v0.0.3. เข้า ตั้งค่า > AI Control Center > กรอกรหัสส่วนตัว > ตรวจรหัส. ระบบเปิด Cloudflare เมื่อรหัสถูก. ลองถาม 'สอน Blender เริ่มต้น 3 ขั้นตอน'. คำตอบจริงติดป้าย Workers AI; หากไม่สำเร็จแสดงข้อผิดพลาด ไม่ปลอมเป็น AI. ปิด Cloudflare หรือกดล็อกเพื่อกลับจำลอง. โหลดใหม่ต้องกรอกรหัสอีกครั้ง. คำขอที่ส่งแล้วอาจยังทำงานแม้กดปิด. ไม่มี retry/fallback อัตโนมัติ.
+5. ทดสอบ PLY-02 ที่ค้าง และ Android APK แยก. APK ยังเป็น offline UI, ไม่เชื่อม AI โดยตั้งใจ (ไม่ขอ INTERNET). ใช้เว็บ Chrome บน Android สำหรับ AI ออนไลน์ก่อน.
+6. GitHub: อัปโหลดซอร์สเต็มรวม android, web, src, tests, .github, wrangler.jsonc ผ่าน PC. อย่าอัปโหลด secret หรือไฟล์ .env. ไม่ต้องซื้อบริการ. หากมีการตั้งค่า Worker เพิ่มเอง ตรวจ bindings ก่อน deploy; แพตช์ออกแบบสำหรับ Worker static เดิมที่ไม่มี binding.
+ทดสอบ Node: node --test tests/worker.test.mjs
+ข้อมูล: ส่งเฉพาะข้อความและบริบทห้องปัจจุบันไม่เกิน 8 ข้อความ/10000 อักขระไป Cloudflare; ไม่ส่งประวัติห้องอื่น ไม่ส่งไฟล์. คำตอบเก็บ localStorage ในเครื่อง. ห้ามส่งข้อมูลผู้ป่วย รหัสผ่าน ข้อมูลลับ. เว็บ UI สาธารณะ แต่ API ต้องใช้ secret. ระบบยังไม่ใช่การยืนยันตัวตนแบบเต็มรูปแบบ. บัญชี Free เป็นเงื่อนไขที่ผู้ใช้ยืนยันเอง ไม่ได้ตรวจจาก billing API. 20 คำขอรวมทุกอุปกรณ์ นับก่อนเรียกโมเดล รวมคำขอล้มเหลว; รีเซ็ตเที่ยงคืน UTC (07:00 ไทย). หากบัญชีเปลี่ยนแผนให้ปิด FREE_PLAN_CONFIRMED ก่อน. ไม่เชื่อม Plus/Ollama/OpenAI API.
